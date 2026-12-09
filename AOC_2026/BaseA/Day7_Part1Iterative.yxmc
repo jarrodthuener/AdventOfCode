@@ -1,0 +1,3161 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2026.4" RunE2="T">
+  <Nodes>
+    <Node ToolID="681">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="222" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Field_1" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="682">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="330" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>LocationType</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-12-07 12:01:22</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>Exact</Operand>
+              <StartDate>2026-12-07 12:01:22</StartDate>
+              <EndDate>2026-12-07 12:01:22</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[LocationType] = "Exact"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="683">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="546" y="282" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="ID" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="FromID" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Left_ID" selected="False" input="Left_" />
+                <SelectField field="Right_LocationType" selected="False" rename="Right_LocationType" input="Right_" />
+                <SelectField field="Right_FromID" selected="False" input="Right_" />
+                <SelectField field="Right_Field_1" selected="True" rename="Right_Field_1" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="684">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="330" y="366" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>LocationType</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-12-07 12:01:37</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <StartDate>2026-12-07 12:01:37</StartDate>
+              <EndDate>2026-12-07 12:01:37</EndDate>
+              <Operand>From</Operand>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[LocationType] = "From"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="685">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="426" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Xdiff" selected="False" />
+            <SelectField field="Ydiff" selected="False" />
+            <SelectField field="FromID" selected="False" />
+            <SelectField field="ID_A" selected="False" />
+            <SelectField field="ID_B" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="686">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="450" y="210" width="100" height="40" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>Check if FROM ID has exact coordinates</Text>
+          <Font name="Arial" size="8.25" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="0" />
+          <Justification Justification="4" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="687">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="666" y="282" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="[X] + [Xdiff]" field="X" size="4" type="Int32" enabled="true" />
+            <FormulaField expression="[Y] + [Ydiff]" field="Y" size="4" type="Int32" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[X = [X] + [Xdiff]
+Y = [Y] + [Ydiff]
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="X" source="Formula: [X] + [Xdiff]" type="Int32" />
+            <Field name="Y" source="Formula: [Y] + [Ydiff]" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="688">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="426" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="X" selected="False" />
+            <SelectField field="Y" selected="False" />
+            <SelectField field="ID_A" selected="False" />
+            <SelectField field="ID_B" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="689">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="426" y="438" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="X" selected="False" />
+            <SelectField field="Y" selected="False" />
+            <SelectField field="Xdiff" selected="False" />
+            <SelectField field="Ydiff" selected="False" />
+            <SelectField field="FromID" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="690">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="714" y="498" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="ID_A" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="ID" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_X" selected="True" rename="X_A" input="Right_" />
+                <SelectField field="Right_Y" selected="True" rename="Y_A" input="Right_" />
+                <SelectField field="Right_LocationType" selected="False" rename="Right_LocationType" input="Right_" />
+                <SelectField field="Right_ID" selected="False" rename="Right_ID" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X_A" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y_A" source="(Multiple Sources)" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="691">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="762" y="282" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Xdiff" selected="False" />
+            <SelectField field="Ydiff" selected="False" />
+            <SelectField field="Right_LocationType" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="X" source="Formula: [X] + [Xdiff]" type="Int32" />
+            <Field name="Y" source="Formula: [Y] + [Ydiff]" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="692">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="894" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="693">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="762" y="198" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Xdiff" selected="False" />
+            <SelectField field="Ydiff" selected="False" />
+            <SelectField field="FromID" selected="False" />
+            <SelectField field="ID_A" selected="False" />
+            <SelectField field="ID_B" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="694">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="834" y="522" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="ID_B" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="ID" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Left_LocationType" selected="False" input="Left_" />
+                <SelectField field="Left_ID_A" selected="False" input="Left_" />
+                <SelectField field="Left_ID_B" selected="False" input="Left_" />
+                <SelectField field="Right_X" selected="True" rename="X_B" input="Right_" />
+                <SelectField field="Right_Y" selected="True" rename="Y_B" input="Right_" />
+                <SelectField field="Right_ID" selected="False" rename="Right_ID" input="Right_" />
+                <SelectField field="Left_Right_LocationType" selected="False" rename="LocationType" input="Left_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X_A" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y_A" source="(Multiple Sources)" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X_A" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y_A" source="(Multiple Sources)" type="Int32" />
+            <Field name="X_B" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y_B" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="695">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="978" y="642" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="iif([X_A] &lt; [X_B],&#xA;[X_A] + abs([X_A] - [X_B])/2,&#xA;[X_A] - abs([X_A] - [X_B])/2)" field="X" size="4" type="Int32" enabled="true" />
+            <FormulaField expression="iif([Y_A] &lt; [Y_B],&#xA;[Y_A] + abs([Y_A] - [Y_B])/2,&#xA;[Y_A] - abs([Y_A] - [Y_B])/2)" field="Y" size="4" type="Int32" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>X = iif([X_A] &lt; [X_B],
+[X_A] + abs([X_A] - [X_B])/2,
+[X_A] - abs([X_A] - [X_B])/...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X_A" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y_A" source="(Multiple Sources)" type="Int32" />
+            <Field name="X_B" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y_B" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="Formula: iif([X_A] &lt; [X_B],&#xA;[X_A] + abs([X_A] - [X_B])/2,&#xA;[X_A] - abs([X_A] - [X_B])/2)" type="Int32" />
+            <Field name="Y" source="Formula: iif([Y_A] &lt; [Y_B],&#xA;[Y_A] + abs([Y_A] - [Y_B])/2,&#xA;[Y_A] - abs([Y_A] - [Y_B])/2)" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="696">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1314" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="697">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1410" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>=</Operator>
+            <Field>ID</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-12-07 12:17:06</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>SHOVEL</Operand>
+              <StartDate>2026-12-07 12:17:06</StartDate>
+              <EndDate>2026-12-07 12:17:06</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[ID] = SHOVEL</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="698">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="1506" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="'True'" field="Complete" size="1" type="Bool" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[Complete = 'True'
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Complete" source="Formula: 'True'" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="699">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="1602" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Allow</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Source_X" selected="False" rename="Source_X" input="Source_" />
+                <SelectField field="Source_Y" selected="False" rename="Source_Y" input="Source_" />
+                <SelectField field="Source_LocationType" selected="False" rename="Source_LocationType" input="Source_" />
+                <SelectField field="Source_ID" selected="False" rename="Source_ID" input="Source_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="Complete" source="Formula: 'True'" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="700">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="1794" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[Complete] = 1
+||  tonumber([Engine.IterationNumber]) &gt;= ToNumber([#1])</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Complete] = 1
+||  tonumber([Engine.IterationNumber]) &gt;= ToNumber([#1])</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="Complete" source="Formula: 'True'" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="Complete" source="Formula: 'True'" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="701">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1398" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="True" />
+          <OutputOrder>
+            <Connection>#4</Connection>
+            <Connection>#1</Connection>
+            <Connection>#3</Connection>
+            <Connection>#2</Connection>
+          </OutputOrder>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="702">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1266" y="270" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="X_A" selected="False" />
+            <SelectField field="Y_A" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="703">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1074" y="642" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="X_A" selected="False" />
+            <SelectField field="Y_A" selected="False" />
+            <SelectField field="X_B" selected="False" />
+            <SelectField field="Y_B" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="Formula: iif([X_A] &lt; [X_B],&#xA;[X_A] + abs([X_A] - [X_B])/2,&#xA;[X_A] - abs([X_A] - [X_B])/2)" type="Int32" />
+            <Field name="Y" source="Formula: iif([Y_A] &lt; [Y_B],&#xA;[Y_A] + abs([Y_A] - [Y_B])/2,&#xA;[Y_A] - abs([Y_A] - [Y_B])/2)" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="704">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="1890" y="390" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Complete" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="709">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="762" y="354" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="710">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="711">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="54" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Iterate</Name>
+          <Abbrev>I</Abbrev>
+          <ShowFieldMap value="True" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="153" />
+              <Fields>
+                <Field name="ID" />
+                <Field name="X" />
+                <Field name="Y" />
+                <Field name="LocationType" />
+                <Field name="Xdiff" />
+                <Field name="Ydiff" />
+                <Field name="FromID" />
+                <Field name="ID_A" />
+                <Field name="ID_B" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>BH</c>
+                  <c>15912</c>
+                  <c>14716</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>BHWB</c>
+                  <c>15049</c>
+                  <c>14600</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>BJ</c>
+                  <c>15980</c>
+                  <c>14873</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>BKHG</c>
+                  <c>15681</c>
+                  <c>15084</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>BQBV</c>
+                  <c>15864</c>
+                  <c>14975</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>CFV</c>
+                  <c>15253</c>
+                  <c>14640</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>CKD</c>
+                  <c>15178</c>
+                  <c>15218</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>DF</c>
+                  <c>15141</c>
+                  <c>14203</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>DMTC</c>
+                  <c>15426</c>
+                  <c>13912</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>FCG</c>
+                  <c>16161</c>
+                  <c>14759</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>GNMN</c>
+                  <c>16110</c>
+                  <c>13780</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>GPCGC</c>
+                  <c>15422</c>
+                  <c>14198</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>GSQ</c>
+                  <c>15290</c>
+                  <c>14712</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>H</c>
+                  <c>16673</c>
+                  <c>14929</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>HSCQFM</c>
+                  <c>16346</c>
+                  <c>14495</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>HTVJTQ</c>
+                  <c>16093</c>
+                  <c>14612</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>HWPTT</c>
+                  <c>15825</c>
+                  <c>14246</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>JBS</c>
+                  <c>16346</c>
+                  <c>14504</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>JGVJJ</c>
+                  <c>14925</c>
+                  <c>15079</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>JK</c>
+                  <c>15004</c>
+                  <c>14477</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>JVNQ</c>
+                  <c>14791</c>
+                  <c>14350</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>K</c>
+                  <c>16136</c>
+                  <c>14433</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>KCSJT</c>
+                  <c>16487</c>
+                  <c>14750</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>KTPTG</c>
+                  <c>15002</c>
+                  <c>14783</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>MBNNP</c>
+                  <c>14940</c>
+                  <c>15005</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>MBTJG</c>
+                  <c>16175</c>
+                  <c>15148</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>MK</c>
+                  <c>15726</c>
+                  <c>15029</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>NDJK</c>
+                  <c>15922</c>
+                  <c>15362</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>NR</c>
+                  <c>15793</c>
+                  <c>14912</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PBF</c>
+                  <c>16337</c>
+                  <c>14267</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PNMB</c>
+                  <c>15894</c>
+                  <c>14418</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PPCSQ</c>
+                  <c>16301</c>
+                  <c>14352</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PT</c>
+                  <c>15366</c>
+                  <c>15184</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>QGSNWB</c>
+                  <c>15648</c>
+                  <c>14028</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>QJNHSK</c>
+                  <c>16556</c>
+                  <c>14764</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>QN</c>
+                  <c>15334</c>
+                  <c>14362</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>QT</c>
+                  <c>14681</c>
+                  <c>14019</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>RTD</c>
+                  <c>15413</c>
+                  <c>14712</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>RVWBM</c>
+                  <c>15758</c>
+                  <c>14780</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>S</c>
+                  <c>15750</c>
+                  <c>15035</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>T</c>
+                  <c>15337</c>
+                  <c>14230</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>TF</c>
+                  <c>16376</c>
+                  <c>14782</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>TJ</c>
+                  <c>16174</c>
+                  <c>14992</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>TQK</c>
+                  <c>15130</c>
+                  <c>14623</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>TRPJ</c>
+                  <c>16002</c>
+                  <c>14180</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>TTM</c>
+                  <c>15217</c>
+                  <c>14146</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>VMDGT</c>
+                  <c>15537</c>
+                  <c>14489</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>VQV</c>
+                  <c>15545</c>
+                  <c>14462</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>WFBD</c>
+                  <c>15567</c>
+                  <c>15057</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>WMBG</c>
+                  <c>15298</c>
+                  <c>14866</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>WPCGK</c>
+                  <c>16209</c>
+                  <c>14934</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>WW</c>
+                  <c>15714</c>
+                  <c>13966</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>WWQCP</c>
+                  <c>15888</c>
+                  <c>14543</c>
+                  <c>Exact</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>BFP</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-207</c>
+                  <c>-5</c>
+                  <c>H</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>C</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>182</c>
+                  <c>-17</c>
+                  <c>WWQCP</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>CPJQMW</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-337</c>
+                  <c>-42</c>
+                  <c>NR</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>CQTBC</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>15</c>
+                  <c>-40</c>
+                  <c>TTM</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>CRJDM</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-218</c>
+                  <c>-144</c>
+                  <c>MWCJ</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>CSK</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>117</c>
+                  <c>-89</c>
+                  <c>WD</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>CVKPFV</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>115</c>
+                  <c>-84</c>
+                  <c>HSMKH</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>D</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>98</c>
+                  <c>7</c>
+                  <c>KJSF</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>DMCJHC</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-188</c>
+                  <c>-201</c>
+                  <c>MTBSF</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>FCR</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>423</c>
+                  <c>-60</c>
+                  <c>SV</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>FPSK</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>74</c>
+                  <c>-149</c>
+                  <c>JP</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>FRN</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-166</c>
+                  <c>149</c>
+                  <c>GQVDH</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>G</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>84</c>
+                  <c>170</c>
+                  <c>HFJP</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>GFH</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-37</c>
+                  <c>-38</c>
+                  <c>KTPTG</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>GWJVH</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-266</c>
+                  <c>-38</c>
+                  <c>FCG</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>HFJP</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>1</c>
+                  <c>-79</c>
+                  <c>B</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>HHCSBR</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>166</c>
+                  <c>-270</c>
+                  <c>CPJQMW</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>HQR</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>153</c>
+                  <c>9</c>
+                  <c>DMCJHC</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>JKG</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>44</c>
+                  <c>-145</c>
+                  <c>HHCSBR</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>JP</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-208</c>
+                  <c>-56</c>
+                  <c>JBS</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>KBBRVM</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>42</c>
+                  <c>100</c>
+                  <c>R</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>KC</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>72</c>
+                  <c>-52</c>
+                  <c>QRJ</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>KJSF</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-173</c>
+                  <c>-37</c>
+                  <c>PBF</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>KN</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-197</c>
+                  <c>162</c>
+                  <c>STKF</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>MCS</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-183</c>
+                  <c>-285</c>
+                  <c>BH</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>MDRHH</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-178</c>
+                  <c>258</c>
+                  <c>TF</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>MQKJCN</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>364</c>
+                  <c>-155</c>
+                  <c>SDJGR</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>MTBSF</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>160</c>
+                  <c>-197</c>
+                  <c>WRBQS</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>NDMMG</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>211</c>
+                  <c>187</c>
+                  <c>CRJDM</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>P</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-211</c>
+                  <c>228</c>
+                  <c>CQTBC</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PDWWF</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-93</c>
+                  <c>109</c>
+                  <c>GNMN</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PGBM</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>362</c>
+                  <c>167</c>
+                  <c>BHWB</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PKSMV</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>127</c>
+                  <c>-113</c>
+                  <c>MBNNP</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PMJP</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-19</c>
+                  <c>-260</c>
+                  <c>BKHG</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PN</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-24</c>
+                  <c>69</c>
+                  <c>TB</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>PR</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-153</c>
+                  <c>85</c>
+                  <c>JK</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>R</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-74</c>
+                  <c>-192</c>
+                  <c>WFBD</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>RR</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-33</c>
+                  <c>57</c>
+                  <c>DJWH</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>SGQTB</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>54</c>
+                  <c>164</c>
+                  <c>NDMMG</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>SM</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-168</c>
+                  <c>-74</c>
+                  <c>HWCT</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>SQBDJ</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>293</c>
+                  <c>-180</c>
+                  <c>PFSC</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>SR</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>238</c>
+                  <c>-50</c>
+                  <c>TJ</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>STKF</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>74</c>
+                  <c>20</c>
+                  <c>JVNQ</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>TB</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>103</c>
+                  <c>112</c>
+                  <c>FRN</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>TKKM</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>67</c>
+                  <c>-199</c>
+                  <c>PNMB</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>VPPGJ</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-87</c>
+                  <c>85</c>
+                  <c>QJNHSK</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>WD</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-185</c>
+                  <c>25</c>
+                  <c>MKM</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>WMHQPT</c>
+                  <c />
+                  <c />
+                  <c>From</c>
+                  <c>-147</c>
+                  <c>156</c>
+                  <c>GSQ</c>
+                  <c />
+                  <c />
+                </r>
+                <r>
+                  <c>B</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>P</c>
+                  <c>T</c>
+                </r>
+                <r>
+                  <c>BD</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>MPT</c>
+                  <c>BRR</c>
+                </r>
+                <r>
+                  <c>BGQJ</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>MQKJCN</c>
+                  <c>SFTDPM</c>
+                </r>
+                <r>
+                  <c>BQNKN</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>PQ</c>
+                  <c>PMJP</c>
+                </r>
+                <r>
+                  <c>BRR</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>RWT</c>
+                  <c>WPJP</c>
+                </r>
+                <r>
+                  <c>CJC</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>DMTC</c>
+                  <c>WW</c>
+                </r>
+                <r>
+                  <c>DJWH</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>SM</c>
+                  <c>PSBCQN</c>
+                </r>
+                <r>
+                  <c>DMP</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>QT</c>
+                  <c>DF</c>
+                </r>
+                <r>
+                  <c>F</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>WHFW</c>
+                  <c>CFV</c>
+                </r>
+                <r>
+                  <c>FMPNCT</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>WMHQPT</c>
+                  <c>RTD</c>
+                </r>
+                <r>
+                  <c>FQCBRR</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>RR</c>
+                  <c>SJC</c>
+                </r>
+                <r>
+                  <c>GFHGF</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>BGQJ</c>
+                  <c>CVKPFV</c>
+                </r>
+                <r>
+                  <c>GQVDH</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>G</c>
+                  <c>CSK</c>
+                </r>
+                <r>
+                  <c>HSMKH</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>D</c>
+                  <c>FPSK</c>
+                </r>
+                <r>
+                  <c>HVSN</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>SP</c>
+                  <c>GFH</c>
+                </r>
+                <r>
+                  <c>HWCT</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>RQDJS</c>
+                  <c>PJNKCS</c>
+                </r>
+                <r>
+                  <c>JD</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>VMDGT</c>
+                  <c>JGVJJ</c>
+                </r>
+                <r>
+                  <c>KJWJQM</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>MNVGQ</c>
+                  <c>KK</c>
+                </r>
+                <r>
+                  <c>KK</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>VQV</c>
+                  <c>JD</c>
+                </r>
+                <r>
+                  <c>KST</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>MDRHH</c>
+                  <c>PC</c>
+                </r>
+                <r>
+                  <c>MKM</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>F</c>
+                  <c>PR</c>
+                </r>
+                <r>
+                  <c>MNVGQ</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>PT</c>
+                  <c>FMPNCT</c>
+                </r>
+                <r>
+                  <c>MPT</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>PDWWF</c>
+                  <c>TKKM</c>
+                </r>
+                <r>
+                  <c>MQMSG</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>RVWBM</c>
+                  <c>NDJK</c>
+                </r>
+                <r>
+                  <c>MWCJ</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>DMP</c>
+                  <c>MCS</c>
+                </r>
+                <r>
+                  <c>PC</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>QF</c>
+                  <c>KJWJQM</c>
+                </r>
+                <r>
+                  <c>PCVT</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>MQMSG</c>
+                  <c>WK</c>
+                </r>
+                <r>
+                  <c>PFSC</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>PPCSQ</c>
+                  <c>KCSJT</c>
+                </r>
+                <r>
+                  <c>PJNKCS</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>RB</c>
+                  <c>FCR</c>
+                </r>
+                <r>
+                  <c>PPRKS</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>KBBRVM</c>
+                  <c>KST</c>
+                </r>
+                <r>
+                  <c>PQ</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>BQBV</c>
+                  <c>KC</c>
+                </r>
+                <r>
+                  <c>PSBCQN</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>SGQTB</c>
+                  <c>QVP</c>
+                </r>
+                <r>
+                  <c>QF</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>BJ</c>
+                  <c>MK</c>
+                </r>
+                <r>
+                  <c>QRJ</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>TQK</c>
+                  <c>S</c>
+                </r>
+                <r>
+                  <c>QVP</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>HSCQFM</c>
+                  <c>SMJ</c>
+                </r>
+                <r>
+                  <c>RB</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>PCVT</c>
+                  <c>C</c>
+                </r>
+                <r>
+                  <c>RQDJS</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>GFHGF</c>
+                  <c>BD</c>
+                </r>
+                <r>
+                  <c>RWT</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>QGSNWB</c>
+                  <c>QN</c>
+                </r>
+                <r>
+                  <c>SDJGR</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>K</c>
+                  <c>CJC</c>
+                </r>
+                <r>
+                  <c>SFTDPM</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>W</c>
+                  <c>HQR</c>
+                </r>
+                <r>
+                  <c>SHOVEL</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>FQCBRR</c>
+                  <c>PN</c>
+                </r>
+                <r>
+                  <c>SJC</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>VDC</c>
+                  <c>HVSN</c>
+                </r>
+                <r>
+                  <c>SMJ</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>GPCGC</c>
+                  <c>TRPJ</c>
+                </r>
+                <r>
+                  <c>SP</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>KN</c>
+                  <c>CKD</c>
+                </r>
+                <r>
+                  <c>SV</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>PKSMV</c>
+                  <c>HWPTT</c>
+                </r>
+                <r>
+                  <c>VDC</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>WMBG</c>
+                  <c>PPRKS</c>
+                </r>
+                <r>
+                  <c>W</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>VPPGJ</c>
+                  <c>SQBDJ</c>
+                </r>
+                <r>
+                  <c>WHFW</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>GWJVH</c>
+                  <c>PGBM</c>
+                </r>
+                <r>
+                  <c>WJ</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>BQNKN</c>
+                  <c>HTVJTQ</c>
+                </r>
+                <r>
+                  <c>WK</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>MBTJG</c>
+                  <c>WPCGK</c>
+                </r>
+                <r>
+                  <c>WPJP</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>JKG</c>
+                  <c>WJ</c>
+                </r>
+                <r>
+                  <c>WRBQS</c>
+                  <c />
+                  <c />
+                  <c>Between</c>
+                  <c />
+                  <c />
+                  <c />
+                  <c>SR</c>
+                  <c>BFP</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="True" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="TextInput:" type="Int32" />
+            <Field name="Y" source="TextInput:" type="Int32" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="712">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="2046" y="90" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Output</Name>
+          <Abbrev>O</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="713">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="1986" y="390" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Output_Iterate</Name>
+          <Abbrev>I</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="714">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.TextBox.QuestionTextBox">
+        <Position x="1326" y="54" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Text Box (714)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="716">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Unique.Unique">
+        <Position x="1698" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UniqueFields>
+            <Field field="ID" />
+            <Field field="LocationType" />
+            <Field field="Xdiff" />
+            <Field field="Ydiff" />
+            <Field field="FromID" />
+            <Field field="ID_A" />
+            <Field field="ID_B" />
+            <Field field="X" />
+            <Field field="Y" />
+            <Field field="Complete" />
+          </UniqueFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Unique">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="Complete" source="Formula: 'True'" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Duplicates">
+          <RecordInfo>
+            <Field name="ID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="LocationType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="Xdiff" source="TextInput:" type="Int32" />
+            <Field name="Ydiff" source="TextInput:" type="Int32" />
+            <Field name="FromID" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_A" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="ID_B" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="X" source="(Multiple Sources)" type="Int32" />
+            <Field name="Y" source="(Multiple Sources)" type="Int32" />
+            <Field name="Complete" source="Formula: 'True'" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnique" />
+    </Node>
+    <Node ToolID="715">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+        <Position x="1230" y="78" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Update Value</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="717">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.NumericUpDown.NumericUpDown">
+        <Position x="1566" y="54" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Numeric Up Down (717)</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="681" Connection="Output" />
+      <Destination ToolID="682" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="682" Connection="False" />
+      <Destination ToolID="684" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="682" Connection="True" />
+      <Destination ToolID="685" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="682" Connection="True" />
+      <Destination ToolID="693" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="683" Connection="Join" />
+      <Destination ToolID="687" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="683" Connection="Right" />
+      <Destination ToolID="709" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="684" Connection="True" />
+      <Destination ToolID="688" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="684" Connection="False" />
+      <Destination ToolID="689" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="685" Connection="Output" />
+      <Destination ToolID="683" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="688" Connection="Output" />
+      <Destination ToolID="683" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="687" Connection="Output" />
+      <Destination ToolID="691" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="689" Connection="Output" />
+      <Destination ToolID="690" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="692" Connection="Output" />
+      <Destination ToolID="690" Connection="Right" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="690" Connection="Left" />
+      <Destination ToolID="701" Connection="Input" />
+    </Connection>
+    <Connection name="#4">
+      <Origin ToolID="696" Connection="Output" />
+      <Destination ToolID="701" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="702" Connection="Output" />
+      <Destination ToolID="701" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="709" Connection="Output" />
+      <Destination ToolID="701" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="690" Connection="Join" />
+      <Destination ToolID="694" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="692" Connection="Output" />
+      <Destination ToolID="694" Connection="Right" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="691" Connection="Output" />
+      <Destination ToolID="692" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="693" Connection="Output" />
+      <Destination ToolID="692" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="692" Connection="Output" />
+      <Destination ToolID="696" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="703" Connection="Output" />
+      <Destination ToolID="696" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="694" Connection="Join" />
+      <Destination ToolID="695" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="694" Connection="Left" />
+      <Destination ToolID="702" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="695" Connection="Output" />
+      <Destination ToolID="703" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="696" Connection="Output" />
+      <Destination ToolID="697" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="715" Connection="Action" />
+      <Destination ToolID="697" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="697" Connection="True" />
+      <Destination ToolID="698" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="698" Connection="Output" />
+      <Destination ToolID="699" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="701" Connection="Output" />
+      <Destination ToolID="699" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="699" Connection="Output" />
+      <Destination ToolID="716" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="700" Connection="False" />
+      <Destination ToolID="704" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="700" Connection="True" />
+      <Destination ToolID="712" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="704" Connection="Output" />
+      <Destination ToolID="713" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="711" Connection="Output" />
+      <Destination ToolID="681" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="714" Connection="Question" />
+      <Destination ToolID="715" Connection="Question" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="716" Connection="Unique" />
+      <Destination ToolID="700" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="717" Connection="Question" />
+      <Destination ToolID="700" Connection="Question" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Text Box (714)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Numeric Up Down (717)</Name>
+        <Value />
+        <IsNumeric value="True" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Day7_Part1Iterative</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="c050d05c-c3ac-4e20-aa64-770ce7528000" />
+      <Telemetry>
+        <PreviousWorkflowId value="" />
+        <OriginWorkflowId value="c050d05c-c3ac-4e20-aa64-770ce7528000" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions>
+        <NoCondition>
+          <Type>NoCondition</Type>
+          <Description>(Always Run)</Description>
+          <True>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="715" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="False" />
+              <Destination>697/Simple/Operands/Operand</Destination>
+            </Action>
+          </True>
+        </NoCondition>
+      </Actions>
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (710)</Name>
+          <ToolId value="710" />
+          <Questions>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (711)</Name>
+              <ToolId value="711" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description />
+              <Name>Macro Output (712)</Name>
+              <ToolId value="712" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description />
+              <Name>Macro Output (713)</Name>
+              <ToolId value="713" />
+            </Question>
+            <Question>
+              <Type>TextBox</Type>
+              <Description>Value to Find</Description>
+              <Name>Text Box (714)</Name>
+              <ToolId value="714" />
+              <Default>SHOVEL</Default>
+              <Password value="False" />
+              <Multiline value="False" />
+              <Hidden value="False" />
+            </Question>
+            <Question>
+              <Type>NumericUpDown</Type>
+              <Description>MaxIterations</Description>
+              <Name>Numeric Up Down (717)</Name>
+              <ToolId value="717" />
+              <Minimum value="0" />
+              <Maximum value="10000" />
+              <Increment value="1" />
+              <Default value="50" />
+              <Decimals value="0" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <IterativeMacro>
+        <Input>Iterate</Input>
+        <Output>Output_Iterate</Output>
+        <IterationLimit value="10000" />
+        <LimitBehavior>Ignore</LimitBehavior>
+        <OutputMode>AllSame</OutputMode>
+      </IterativeMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="711" Selected="True" />
+        <Tool ToolId="712" Selected="True" />
+        <Tool ToolId="713" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>

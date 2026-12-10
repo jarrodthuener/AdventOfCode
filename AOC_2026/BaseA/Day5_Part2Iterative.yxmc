@@ -1,0 +1,1683 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2026.5" RunE2="T">
+  <Nodes>
+    <Node ToolID="372">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="3474" y="666" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Operation" selected="False" />
+            <SelectField field="OpType" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="value" source="(Multiple Sources)" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="351">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2778" y="210" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="ToNumber(Tostring([value])+[Operation])" field="value" size="8" type="Int64" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[value = ToNumber(Tostring([value])+[Operation])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="Formula: ToNumber(Tostring([value])+[Operation])" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="352">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="2634" y="222" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[OpType] = "append"</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[OpType] = "append"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="353">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+        <Position x="2718" y="678" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldName>Oct_RecordID</FieldName>
+          <StartValue>1</StartValue>
+          <FieldType>Int32</FieldType>
+          <FieldSize>6</FieldSize>
+          <Position>0</Position>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Oct_RecordID" source="RecordID: Starting Value=1" type="Int32" />
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+    </Node>
+    <Node ToolID="354">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RegEx.RegEx">
+        <Position x="2886" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Field>binary</Field>
+          <RegExExpression value="(\d\d\d)" />
+          <CaseInsensitve value="True" />
+          <Method>ParseSimple</Method>
+          <Replace expression="">
+            <CopyUnmatched value="True" />
+          </Replace>
+          <ParseSimple>
+            <SplitToRows value="True" />
+          </ParseSimple>
+          <ParseComplex>
+            <Field field="RegExOut1" type="V_WString" size="1073741823" />
+          </ParseComplex>
+          <Match>
+            <Field>Operation_Matched</Field>
+            <ErrorUnmatched value="False" />
+          </Match>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Oct_RecordID" source="RecordID: Starting Value=1" type="Int32" />
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="binary" size="1073741823" source="Formula: padleft([binary],[new_length],'0')" type="V_WString" />
+            <Field name="new_length" source="Formula: iif(mod(length([binary]),3) == 0, &#xA;length([binary]),&#xA;(floor(length([binary])/3)+1) * 3&#xA;)" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRegEx" />
+    </Node>
+    <Node ToolID="355">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2982" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="BinToInt([binary])" field="oct_num" size="2" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[oct_num = BinToInt([binary])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Oct_RecordID" source="RecordID: Starting Value=1" type="Int32" />
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="binary" size="1073741823" source="Formula: padleft([binary],[new_length],'0')" type="V_WString" />
+            <Field name="new_length" source="Formula: iif(mod(length([binary]),3) == 0, &#xA;length([binary]),&#xA;(floor(length([binary])/3)+1) * 3&#xA;)" type="Int16" />
+            <Field name="oct_num" size="2" source="Formula: BinToInt([binary])" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="356">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="3078" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Oct_RecordID" action="GroupBy" rename="Oct_RecordID" />
+            <SummarizeField field="Operation" action="GroupBy" rename="Operation" />
+            <SummarizeField field="oct_num" action="Concat" rename="value">
+              <Concat_Start />
+              <Separator />
+              <Concat_End />
+            </SummarizeField>
+            <SummarizeField field="OpType" action="GroupBy" rename="OpType" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Oct_RecordID" source="Summarize: GroupBy - Oct_RecordID" type="Int32" />
+            <Field name="Operation" size="2147483647" source="Summarize: GroupBy - Operation" type="V_String" />
+            <Field name="value" size="1073741823" source="Summarize: Concat - oct_num" type="V_WString" />
+            <Field name="OpType" size="2147483647" source="Summarize: GroupBy - OpType" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="357">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="3270" y="678" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="(Multiple Sources)" type="V_String" />
+            <Field name="value" source="(Multiple Sources)" type="Int64" />
+            <Field name="OpType" size="2147483647" source="(Multiple Sources)" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="358">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="3174" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Oct_RecordID" selected="False" />
+            <SelectField field="value" selected="True" type="Int64" size="8" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="Summarize: GroupBy - Operation" type="V_String" />
+            <Field name="value" source="Summarize: Concat - oct_num" type="Int64" />
+            <Field name="OpType" size="2147483647" source="Summarize: GroupBy - OpType" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="363">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="2634" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[OpType] = "multiply"</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[OpType] = "multiply"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="364">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="2634" y="414" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[OpType] = "divide"</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[OpType] = "divide"</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="365">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="2634" y="510" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression><![CDATA[[OpType] = "replace"
+]]></Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[[OpType] = "replace"
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="366">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="2634" y="606" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression><![CDATA[[OpType] = "bksp"
+]]></Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[[OpType] = "bksp"
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="367">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2778" y="498" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="tonumber(ReplaceChar(tostring([value]),REGEX_Replace([Operation], '(\d+)-&gt;(\d+)','$1'),REGEX_Replace([Operation], '(\d+)-&gt;(\d+)','$2')))" field="value" size="8" type="Int64" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>value = tonumber(ReplaceChar(tostring([value]),REGEX_Replace([Operation], '(\d+)...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="Formula: tonumber(ReplaceChar(tostring([value]),REGEX_Replace([Operation], '(\d+)-&gt;(\d+)','$1'),REGEX_Replace([Operation], '(\d+)-&gt;(\d+)','$2')))" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="368">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2778" y="594" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="ToNumber(left(ToString(value),Length(ToString(value))-1))" field="value" size="8" type="Int64" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[value = ToNumber(left(ToString(value),Length(ToString(value))-1))
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="Formula: ToNumber(left(ToString(value),Length(ToString(value))-1))" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="369">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2778" y="306" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="value * tonumber([Operation])" field="value" size="8" type="Int64" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[value = value * tonumber([Operation])
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="Formula: value * tonumber([Operation])" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="370">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2778" y="390" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="floor([value]/tonumber([Operation]))" field="value" size="8" type="Int64" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[value = floor([value]/tonumber([Operation]))
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="Formula: floor([value]/tonumber([Operation]))" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="371">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="2790" y="690" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="IntToBin(value)&#xA;" field="binary" size="1073741823" type="V_WString" enabled="true" />
+            <FormulaField expression="iif(mod(length([binary]),3) == 0, &#xA;length([binary]),&#xA;(floor(length([binary])/3)+1) * 3&#xA;)" field="new_length" size="2" type="Int16" enabled="true" />
+            <FormulaField expression="padleft([binary],[new_length],'0')" field="binary" size="1073741823" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>binary = IntToBin(value)
+
+new_length = iif(mod(length([binary]),3) == 0, 
+length...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Oct_RecordID" source="RecordID: Starting Value=1" type="Int32" />
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="binary" size="1073741823" source="Formula: padleft([binary],[new_length],'0')" type="V_WString" />
+            <Field name="new_length" source="Formula: iif(mod(length([binary]),3) == 0, &#xA;length([binary]),&#xA;(floor(length([binary])/3)+1) * 3&#xA;)" type="Int16" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="362">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="2322" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="361">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="2190" y="378" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Allow</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="True" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Target_Operation" selected="False" input="Target_" />
+                <SelectField field="Source_Operation" selected="True" input="Source_" />
+                <SelectField field="Target_value" selected="True" input="Target_" />
+                <SelectField field="Target_OpType" selected="False" input="Target_" />
+                <SelectField field="Source_OpType" selected="True" input="Source_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="360">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="2010" y="498" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="value" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="373">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="374">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="1878" y="402" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Values</Name>
+          <Abbrev>V</Abbrev>
+          <ShowFieldMap value="False" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="9" />
+              <Fields>
+                <Field name="value" />
+                <Field name="possible_values" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+                <r>
+                  <c>0</c>
+                  <c>1,2,3,4,5</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="True" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="value" source="TextInput:" type="Int32" />
+            <Field name="possible_values" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="375">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="4494" y="630" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Iterate</Name>
+          <Abbrev>I</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="381">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="4134" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>Simple</Mode>
+          <Simple>
+            <Operator>IsTrue</Operator>
+            <Field>Finished</Field>
+            <Operands>
+              <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+              <DateType>fixed</DateType>
+              <PeriodDate>2026-12-10 15:40:08</PeriodDate>
+              <PeriodType>
+              </PeriodType>
+              <PeriodCount>0</PeriodCount>
+              <Operand>
+              </Operand>
+              <StartDate>2026-12-10 15:40:08</StartDate>
+              <EndDate>2026-12-10 15:40:08</EndDate>
+            </Operands>
+          </Simple>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[Finished] = 1</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Right_CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Finished" source="Formula: iif([CountDistinct_possible_values]==[Right_CountDistinct_possible_values],'true','false')" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Right_CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Finished" source="Formula: iif([CountDistinct_possible_values]==[Right_CountDistinct_possible_values],'true','false')" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="383">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="3630" y="654" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="value" action="GroupBy" rename="value" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="386">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="3978" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Error</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Source_CountDistinct_value" selected="False" input="Source_" />
+                <SelectField field="Source_Right_CountDistinct_value" selected="False" input="Source_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Right_CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Finished" source="Formula: iif([CountDistinct_possible_values]==[Right_CountDistinct_possible_values],'true','false')" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="387">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="4290" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="CountDistinct_possible_values" selected="False" />
+            <SelectField field="Right_CountDistinct_possible_values" selected="False" />
+            <SelectField field="Finished" selected="False" />
+            <SelectField field="CountDistinct_value" selected="False" />
+            <SelectField field="Right_CountDistinct_value" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="382">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="4026" y="1038" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="iif([CountDistinct_possible_values]==[Right_CountDistinct_possible_values],'true','false')" field="Finished" size="1" type="Bool" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Finished = iif([CountDistinct_possible_values]==[Right_CountDistinct_possible_va...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Right_CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Finished" source="Formula: iif([CountDistinct_possible_values]==[Right_CountDistinct_possible_values],'true','false')" type="Bool" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="380">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="3930" y="1038" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="True">
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_CountDistinct_value" selected="True" rename="Right_CountDistinct_value" input="Right_" />
+                <SelectField field="Right_value" selected="True" rename="Right_value" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+            <Field name="Right_CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="376">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="3798" y="1062" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="possible_values" action="CountDistinct" rename="CountDistinct_possible_values" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="393">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+        <Position x="3534" y="882" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Field>possible_values</Field>
+          <Delimeters value="," />
+          <NumFields value="3" />
+          <Mode value="Rows" />
+          <Flags value="0" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field description="TextToColumns: Parsed from possible_values" name="possible_values" size="2147483647" source="TextToColumns: Parsed from possible_values" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+    </Node>
+    <Node ToolID="394">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+        <Position x="3726" y="750" />
+      </GuiSettings>
+      <Properties>
+        <Configuration joinByRecordPos="False">
+          <JoinInfo connection="Left">
+            <Field field="value" />
+          </JoinInfo>
+          <JoinInfo connection="Right">
+            <Field field="possible_values" />
+          </JoinInfo>
+          <SelectConfiguration>
+            <Configuration outputConnection="Join">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Right_possible_values" selected="False" input="Right_" />
+                <SelectField field="Right_value" selected="True" rename="Right_value" input="Right_" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Left">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Join">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="Right">
+          <RecordInfo>
+            <Field description="TextToColumns: Parsed from possible_values" name="possible_values" source="TextToColumns: Parsed from possible_values" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+    </Node>
+    <Node ToolID="395">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="3630" y="846" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="possible_values" selected="True" type="Int32" size="4" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field description="TextToColumns: Parsed from possible_values" name="possible_values" source="TextToColumns: Parsed from possible_values" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="398">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="3366" y="678" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression><![CDATA[[value]<=9999 ]]></Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[[value]<=9999 ]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="True">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="(Multiple Sources)" type="V_String" />
+            <Field name="value" source="(Multiple Sources)" type="Int64" />
+            <Field name="OpType" size="2147483647" source="(Multiple Sources)" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+        <MetaInfo connection="False">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="(Multiple Sources)" type="V_String" />
+            <Field name="value" source="(Multiple Sources)" type="Int64" />
+            <Field name="OpType" size="2147483647" source="(Multiple Sources)" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="399">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="4386" y="618" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Error</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="value" source="Summarize: GroupBy - value" type="Int64" />
+            <Field name="possible_values" size="2147483647" source="Summarize: Concat - possible_values" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="400">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sample.Sample">
+        <Position x="3414" y="882" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Mode>First</Mode>
+          <N>1</N>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>First 1 rows</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="possible_values" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSample" />
+    </Node>
+    <Node ToolID="401">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="3222" y="894" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="value" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="possible_values" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="384">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroInput.MacroInput">
+        <Position x="1902" y="498" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <UseFileInput value="False" />
+          <Name>Operations</Name>
+          <Abbrev>O</Abbrev>
+          <ShowFieldMap value="True" />
+          <Optional value="False" />
+          <TextInput>
+            <Configuration>
+              <NumRows value="9" />
+              <Fields>
+                <Field name="Operation" />
+                <Field name="OpType" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>1-&gt;9</c>
+                  <c>replace</c>
+                </r>
+                <r>
+                  <c>5</c>
+                  <c>multiply</c>
+                </r>
+                <r>
+                  <c>3</c>
+                  <c>divide</c>
+                </r>
+                <r>
+                  <c>2</c>
+                  <c>append</c>
+                </r>
+                <r>
+                  <c>0-&gt;8</c>
+                  <c>replace</c>
+                </r>
+                <r>
+                  <c>7</c>
+                  <c>multiply</c>
+                </r>
+                <r>
+                  <c>bksp</c>
+                  <c>bksp</c>
+                </r>
+                <r>
+                  <c>oct</c>
+                  <c>oct</c>
+                </r>
+                <r>
+                  <c>9</c>
+                  <c>append</c>
+                </r>
+              </Data>
+            </Configuration>
+          </TextInput>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Operation" size="2147483647" source="TextInput:" type="V_String" />
+            <Field name="OpType" size="2147483647" source="TextInput:" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroInput" />
+    </Node>
+    <Node ToolID="388">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="2094" y="402" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="possible_values" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="value" source="TextInput:" type="Int32" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="396">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="3990" y="894" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="possible_values" action="Concat" rename="possible_values">
+              <Concat_Start />
+              <Separator>,</Separator>
+              <Concat_End />
+            </SummarizeField>
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="possible_values" size="2147483647" source="Summarize: Concat - possible_values" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="385">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="4254" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Output385</Name>
+          <Abbrev />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="379">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="3798" y="954" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="possible_values" action="CountDistinct" rename="CountDistinct_possible_values" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="CountDistinct_possible_values" source="Summarize: CountDistinct - possible_values" type="Int64" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="397">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="3834" y="858" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="possible_values" selected="True" type="String" size="4" />
+            <SelectField field="value" selected="True" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field description="TextToColumns: Parsed from possible_values" name="possible_values" size="4" source="TextToColumns: Parsed from possible_values" type="String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="372" Connection="Output" />
+      <Destination ToolID="383" Connection="Input" />
+    </Connection>
+    <Connection name="#6">
+      <Origin ToolID="351" Connection="Output" />
+      <Destination ToolID="357" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="358" Connection="Output" />
+      <Destination ToolID="357" Connection="Input" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="367" Connection="Output" />
+      <Destination ToolID="357" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="368" Connection="Output" />
+      <Destination ToolID="357" Connection="Input" />
+    </Connection>
+    <Connection name="#5">
+      <Origin ToolID="369" Connection="Output" />
+      <Destination ToolID="357" Connection="Input" />
+    </Connection>
+    <Connection name="#4">
+      <Origin ToolID="370" Connection="Output" />
+      <Destination ToolID="357" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="352" Connection="True" />
+      <Destination ToolID="351" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="352" Connection="False" />
+      <Destination ToolID="363" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="353" Connection="Output" />
+      <Destination ToolID="371" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="354" Connection="Output" />
+      <Destination ToolID="355" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="355" Connection="Output" />
+      <Destination ToolID="356" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="356" Connection="Output" />
+      <Destination ToolID="358" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="357" Connection="Output" />
+      <Destination ToolID="398" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="363" Connection="True" />
+      <Destination ToolID="369" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="363" Connection="False" />
+      <Destination ToolID="364" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="364" Connection="True" />
+      <Destination ToolID="370" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="364" Connection="False" />
+      <Destination ToolID="365" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="365" Connection="True" />
+      <Destination ToolID="367" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="365" Connection="False" />
+      <Destination ToolID="366" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="366" Connection="True" />
+      <Destination ToolID="368" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="366" Connection="False" />
+      <Destination ToolID="353" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="371" Connection="Output" />
+      <Destination ToolID="354" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="362" Connection="Output" />
+      <Destination ToolID="352" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="361" Connection="Output" />
+      <Destination ToolID="362" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="360" Connection="Output" />
+      <Destination ToolID="361" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="388" Connection="Output" />
+      <Destination ToolID="361" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="374" Connection="Output" />
+      <Destination ToolID="388" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="374" Connection="Output" />
+      <Destination ToolID="401" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="381" Connection="False" />
+      <Destination ToolID="387" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="383" Connection="Output" />
+      <Destination ToolID="394" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="395" Connection="Output" />
+      <Destination ToolID="394" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="386" Connection="Output" />
+      <Destination ToolID="381" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="387" Connection="Output" />
+      <Destination ToolID="399" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="396" Connection="Output" />
+      <Destination ToolID="399" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="382" Connection="Output" />
+      <Destination ToolID="386" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="394" Connection="Join" />
+      <Destination ToolID="386" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="380" Connection="Join" />
+      <Destination ToolID="382" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="376" Connection="Output" />
+      <Destination ToolID="380" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="379" Connection="Output" />
+      <Destination ToolID="380" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="393" Connection="Output" />
+      <Destination ToolID="395" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="393" Connection="Output" />
+      <Destination ToolID="379" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="394" Connection="Right" />
+      <Destination ToolID="397" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="394" Connection="Join" />
+      <Destination ToolID="385" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="398" Connection="True" />
+      <Destination ToolID="372" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="399" Connection="Output" />
+      <Destination ToolID="375" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="400" Connection="Output" />
+      <Destination ToolID="393" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="401" Connection="Output" />
+      <Destination ToolID="400" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="384" Connection="Output" />
+      <Destination ToolID="360" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="397" Connection="Output" />
+      <Destination ToolID="396" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="397" Connection="Output" />
+      <Destination ToolID="376" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Day5_Part2Iterative</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="f7e25748-ddd2-49cc-86a5-30275d5aa976" />
+      <Telemetry>
+        <PreviousWorkflowId value="" />
+        <OriginWorkflowId value="f7e25748-ddd2-49cc-86a5-30275d5aa976" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions />
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (373)</Name>
+          <ToolId value="373" />
+          <Questions>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (374)</Name>
+              <ToolId value="374" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description />
+              <Name>Macro Output (375)</Name>
+              <ToolId value="375" />
+            </Question>
+            <Question>
+              <Type>MacroInput</Type>
+              <Description />
+              <Name>Macro Input (384)</Name>
+              <ToolId value="384" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (385)</Description>
+              <Name>Macro Output (385)</Name>
+              <ToolId value="385" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImageStd value="39" />
+      <MacroInputs />
+      <MacroOutputs />
+      <IterativeMacro>
+        <Input>Values</Input>
+        <Output>Iterate</Output>
+        <IterationLimit value="10000" />
+        <LimitBehavior>Error</LimitBehavior>
+        <OutputMode>AllSame</OutputMode>
+      </IterativeMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="374" Selected="True" />
+        <Tool ToolId="375" Selected="True" />
+        <Tool ToolId="385" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>

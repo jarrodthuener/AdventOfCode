@@ -20,11 +20,11 @@
     </Node>
     <Node ToolID="273">
       <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
-        <Position x="186" y="54" />
+        <Position x="822" y="54" />
       </GuiSettings>
       <Properties>
         <Configuration>
-          <TempFile>C:\ProgramData\Alteryx\Engine\Engine_34220_bcb622453def4eb69b0a503f9af8fc0b_\Engine_34220_c733c2d91b0f4d4b882c867e052d53fd~.yxdb</TempFile>
+          <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_bff4cdafc2064f6391b7f822bfd18f0d~.yxdb</TempFile>
           <TempFileDataProfiling />
           <Layout>
             <ViewMode>Single</ViewMode>
@@ -46,11 +46,3243 @@
       </Properties>
       <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
     </Node>
+    <Node ToolID="274">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+        <Position x="186" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldName>RecordID</FieldName>
+          <StartValue>1</StartValue>
+          <FieldType>Int32</FieldType>
+          <FieldSize>6</FieldSize>
+          <Position>0</Position>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+    </Node>
+    <Node ToolID="275">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="270" y="42" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="RecordID" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>RecordID - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="276">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+        <Position x="354" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldName>Y</FieldName>
+          <StartValue>0</StartValue>
+          <FieldType>Int16</FieldType>
+          <FieldSize>6</FieldSize>
+          <Position>0</Position>
+          <GroupFields orderChanged="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+    </Node>
+    <Node ToolID="277">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="726" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="True" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="coor" selected="True" />
+            <SelectField field="X" selected="True" />
+            <SelectField field="Y" selected="True" />
+            <SelectField field="RecordID" selected="False" />
+            <SelectField field="Field_1" selected="True" rename="tile" size="1" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="279">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RegEx.RegEx">
+        <Position x="450" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Field>Field_1</Field>
+          <RegExExpression value="." />
+          <CaseInsensitve value="True" />
+          <Method>ParseSimple</Method>
+          <Replace expression="">
+            <CopyUnmatched value="True" />
+          </Replace>
+          <ParseSimple>
+            <SplitToRows value="True" />
+          </ParseSimple>
+          <ParseComplex>
+            <Field field="No Marked Groups Found" type="No Marked Groups Found" size="No Marked Groups Found" />
+          </ParseComplex>
+          <Match>
+            <Field>Field_1_Matched</Field>
+            <ErrorUnmatched value="False" />
+          </Match>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRegEx" />
+    </Node>
+    <Node ToolID="280">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+        <Position x="534" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldName>X</FieldName>
+          <StartValue>0</StartValue>
+          <FieldType>Int16</FieldType>
+          <FieldSize>6</FieldSize>
+          <Position>0</Position>
+          <GroupFields orderChanged="False">
+            <Field name="Y" />
+          </GroupFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+    </Node>
+    <Node ToolID="281">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+        <Position x="1026" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupFields>
+            <Field field="Y" />
+          </GroupFields>
+          <HeaderField field="X" />
+          <DataField field="tile" />
+          <Methods>
+            <Method method="First" />
+            <Separator>,</Separator>
+            <FieldSize value="2048" />
+          </Methods>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Y" source="CrossTab:Group:First:" type="Int16" />
+            <Field name="0" size="1" source="CrossTab:Header:X:0:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="1" size="1" source="CrossTab:Header:X:1:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="2" size="1" source="CrossTab:Header:X:2:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="3" size="1" source="CrossTab:Header:X:3:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="4" size="1" source="CrossTab:Header:X:4:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="5" size="1" source="CrossTab:Header:X:5:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="6" size="1" source="CrossTab:Header:X:6:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="7" size="1" source="CrossTab:Header:X:7:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="8" size="1" source="CrossTab:Header:X:8:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="9" size="1" source="CrossTab:Header:X:9:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="10" size="1" source="CrossTab:Header:X:10:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="11" size="1" source="CrossTab:Header:X:11:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="12" size="1" source="CrossTab:Header:X:12:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="13" size="1" source="CrossTab:Header:X:13:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="14" size="1" source="CrossTab:Header:X:14:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="15" size="1" source="CrossTab:Header:X:15:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="16" size="1" source="CrossTab:Header:X:16:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="17" size="1" source="CrossTab:Header:X:17:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="18" size="1" source="CrossTab:Header:X:18:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="19" size="1" source="CrossTab:Header:X:19:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="20" size="1" source="CrossTab:Header:X:20:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="21" size="1" source="CrossTab:Header:X:21:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="22" size="1" source="CrossTab:Header:X:22:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="23" size="1" source="CrossTab:Header:X:23:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="24" size="1" source="CrossTab:Header:X:24:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="25" size="1" source="CrossTab:Header:X:25:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="26" size="1" source="CrossTab:Header:X:26:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="27" size="1" source="CrossTab:Header:X:27:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="28" size="1" source="CrossTab:Header:X:28:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="29" size="1" source="CrossTab:Header:X:29:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="30" size="1" source="CrossTab:Header:X:30:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="31" size="1" source="CrossTab:Header:X:31:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="32" size="1" source="CrossTab:Header:X:32:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="33" size="1" source="CrossTab:Header:X:33:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="34" size="1" source="CrossTab:Header:X:34:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="35" size="1" source="CrossTab:Header:X:35:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="36" size="1" source="CrossTab:Header:X:36:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="37" size="1" source="CrossTab:Header:X:37:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="38" size="1" source="CrossTab:Header:X:38:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="39" size="1" source="CrossTab:Header:X:39:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="40" size="1" source="CrossTab:Header:X:40:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="41" size="1" source="CrossTab:Header:X:41:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="42" size="1" source="CrossTab:Header:X:42:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="43" size="1" source="CrossTab:Header:X:43:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="44" size="1" source="CrossTab:Header:X:44:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="45" size="1" source="CrossTab:Header:X:45:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="46" size="1" source="CrossTab:Header:X:46:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="47" size="1" source="CrossTab:Header:X:47:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="48" size="1" source="CrossTab:Header:X:48:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="49" size="1" source="CrossTab:Header:X:49:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="50" size="1" source="CrossTab:Header:X:50:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="51" size="1" source="CrossTab:Header:X:51:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="52" size="1" source="CrossTab:Header:X:52:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="53" size="1" source="CrossTab:Header:X:53:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="54" size="1" source="CrossTab:Header:X:54:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="55" size="1" source="CrossTab:Header:X:55:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="56" size="1" source="CrossTab:Header:X:56:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="57" size="1" source="CrossTab:Header:X:57:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="58" size="1" source="CrossTab:Header:X:58:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="59" size="1" source="CrossTab:Header:X:59:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="60" size="1" source="CrossTab:Header:X:60:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="61" size="1" source="CrossTab:Header:X:61:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="62" size="1" source="CrossTab:Header:X:62:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="63" size="1" source="CrossTab:Header:X:63:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="64" size="1" source="CrossTab:Header:X:64:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="65" size="1" source="CrossTab:Header:X:65:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="66" size="1" source="CrossTab:Header:X:66:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="67" size="1" source="CrossTab:Header:X:67:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="68" size="1" source="CrossTab:Header:X:68:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="69" size="1" source="CrossTab:Header:X:69:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="70" size="1" source="CrossTab:Header:X:70:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="71" size="1" source="CrossTab:Header:X:71:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="72" size="1" source="CrossTab:Header:X:72:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="73" size="1" source="CrossTab:Header:X:73:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="74" size="1" source="CrossTab:Header:X:74:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="75" size="1" source="CrossTab:Header:X:75:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="76" size="1" source="CrossTab:Header:X:76:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="77" size="1" source="CrossTab:Header:X:77:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="78" size="1" source="CrossTab:Header:X:78:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="79" size="1" source="CrossTab:Header:X:79:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="80" size="1" source="CrossTab:Header:X:80:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="81" size="1" source="CrossTab:Header:X:81:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="82" size="1" source="CrossTab:Header:X:82:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="83" size="1" source="CrossTab:Header:X:83:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="84" size="1" source="CrossTab:Header:X:84:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="85" size="1" source="CrossTab:Header:X:85:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="86" size="1" source="CrossTab:Header:X:86:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="87" size="1" source="CrossTab:Header:X:87:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="88" size="1" source="CrossTab:Header:X:88:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="89" size="1" source="CrossTab:Header:X:89:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="90" size="1" source="CrossTab:Header:X:90:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="91" size="1" source="CrossTab:Header:X:91:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="92" size="1" source="CrossTab:Header:X:92:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="93" size="1" source="CrossTab:Header:X:93:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="94" size="1" source="CrossTab:Header:X:94:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="95" size="1" source="CrossTab:Header:X:95:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="96" size="1" source="CrossTab:Header:X:96:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="97" size="1" source="CrossTab:Header:X:97:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="98" size="1" source="CrossTab:Header:X:98:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="99" size="1" source="CrossTab:Header:X:99:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="100" size="1" source="CrossTab:Header:X:100:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="101" size="1" source="CrossTab:Header:X:101:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="102" size="1" source="CrossTab:Header:X:102:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="103" size="1" source="CrossTab:Header:X:103:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="104" size="1" source="CrossTab:Header:X:104:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="105" size="1" source="CrossTab:Header:X:105:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="106" size="1" source="CrossTab:Header:X:106:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="107" size="1" source="CrossTab:Header:X:107:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="108" size="1" source="CrossTab:Header:X:108:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="109" size="1" source="CrossTab:Header:X:109:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="110" size="1" source="CrossTab:Header:X:110:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="111" size="1" source="CrossTab:Header:X:111:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="112" size="1" source="CrossTab:Header:X:112:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="113" size="1" source="CrossTab:Header:X:113:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="114" size="1" source="CrossTab:Header:X:114:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="115" size="1" source="CrossTab:Header:X:115:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="116" size="1" source="CrossTab:Header:X:116:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="117" size="1" source="CrossTab:Header:X:117:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="118" size="1" source="CrossTab:Header:X:118:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="119" size="1" source="CrossTab:Header:X:119:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="120" size="1" source="CrossTab:Header:X:120:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="121" size="1" source="CrossTab:Header:X:121:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="122" size="1" source="CrossTab:Header:X:122:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="123" size="1" source="CrossTab:Header:X:123:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="124" size="1" source="CrossTab:Header:X:124:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="125" size="1" source="CrossTab:Header:X:125:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="126" size="1" source="CrossTab:Header:X:126:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="127" size="1" source="CrossTab:Header:X:127:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="128" size="1" source="CrossTab:Header:X:128:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="129" size="1" source="CrossTab:Header:X:129:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="130" size="1" source="CrossTab:Header:X:130:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="131" size="1" source="CrossTab:Header:X:131:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="132" size="1" source="CrossTab:Header:X:132:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="133" size="1" source="CrossTab:Header:X:133:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="134" size="1" source="CrossTab:Header:X:134:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="135" size="1" source="CrossTab:Header:X:135:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="136" size="1" source="CrossTab:Header:X:136:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="137" size="1" source="CrossTab:Header:X:137:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="138" size="1" source="CrossTab:Header:X:138:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+            <Field name="139" size="1" source="CrossTab:Header:X:139:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+    </Node>
+    <Node ToolID="283">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1122" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="Y" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Y - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="291">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="630" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="tostring(x)+','+tostring(y)" field="coor" size="12" type="V_WString" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText><![CDATA[coor = tostring(x)+','+tostring(y)
+]]></DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="364">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+        <Position x="354" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Expression>[tile] NOT IN (".","#")</Expression>
+          <Mode>Custom</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>[tile] NOT IN (".","#")</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+    </Node>
+    <Node ToolID="365">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="546" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="switch([tile],0,&#xA;'|',2,&#xA;'-',3,&#xA;'F',5,&#xA;'7',7,&#xA;'L',11,&#xA;'J',13&#xA;) * ([TopEdgeY]-Y+1 + (1000 * X))  //position factor" field="ps" size="8" type="Int64" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>ps = switch([tile],0,
+'|',2,
+'-',3,
+'F',5,
+'7',7,
+'L',11,
+'J',13
+) * ([TopEdgeY]...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="366">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="294" y="390" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="Y" action="Max" rename="TopEdgeY" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="367">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+        <Position x="450" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <CartesianMode>Error</CartesianMode>
+          <SelectConfiguration>
+            <Configuration outputConnection="Output">
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+          </SelectConfiguration>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+    </Node>
+    <Node ToolID="369">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+        <Position x="642" y="330" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SummarizeFields>
+            <SummarizeField field="ps" action="Sum" rename="Sum_ps" />
+          </SummarizeFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+    </Node>
+    <Node ToolID="402">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="401" y="533" width="1705" height="537" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 368</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="374">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+            <Position x="582" y="785" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <NumRows value="4" />
+              <Fields>
+                <Field name="adj_label" />
+                <Field name="X_offset" />
+                <Field name="Y_offset" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>above</c>
+                  <c>0</c>
+                  <c>1</c>
+                </r>
+                <r>
+                  <c>below</c>
+                  <c>0</c>
+                  <c>-1</c>
+                </r>
+                <r>
+                  <c>left</c>
+                  <c>-1</c>
+                  <c>0</c>
+                </r>
+                <r>
+                  <c>right</c>
+                  <c>1</c>
+                  <c>0</c>
+                </r>
+              </Data>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+        </Node>
+        <Node ToolID="375">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+            <Position x="666" y="750" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <CartesianMode>Error</CartesianMode>
+              <SelectConfiguration>
+                <Configuration outputConnection="Output">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+        </Node>
+        <Node ToolID="376">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="762" y="749" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="X+[X_offset]" field="adj_X" size="2" type="Int16" enabled="true" />
+                <FormulaField expression="Y+[Y_offset]" field="adj_Y" size="2" type="Int16" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[adj_X = X+[X_offset]
+adj_Y = Y+[Y_offset]
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="377">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="534" y="726" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>[tile] NOT IN (".",'#')</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[tile] NOT IN (".",'#')</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="378">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="426" y="714" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="379">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="966" y="726" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="adj_X" />
+                <Field field="adj_Y" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="X" />
+                <Field field="Y" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_coor" selected="True" input="Left_" />
+                    <SelectField field="Left_X" selected="True" input="Left_" />
+                    <SelectField field="Left_Y" selected="True" input="Left_" />
+                    <SelectField field="Left_tile" selected="True" input="Left_" />
+                    <SelectField field="Left_adj_label" selected="True" input="Left_" />
+                    <SelectField field="Left_adj_X" selected="True" input="Left_" />
+                    <SelectField field="Left_adj_Y" selected="True" input="Left_" />
+                    <SelectField field="Right_coor" selected="True" rename="adj_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="False" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="False" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_tile" selected="True" rename="adj_tile" input="Right_" />
+                    <SelectField field="Right_adj_label" selected="False" rename="Right_adj_label" input="Right_" />
+                    <SelectField field="Right_adj_X" selected="False" rename="Right_adj_X" input="Right_" />
+                    <SelectField field="Right_adj_Y" selected="False" rename="Right_adj_Y" input="Right_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="380">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1110" y="642" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="adj_tile" action="GroupBy" rename="adj_tile" />
+                <SummarizeField field="adj_tile" action="Count" rename="Count" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="381">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Arrange.Arrange">
+            <Position x="1350" y="582" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <KeyFields orderChanged="False">
+                <Field name="coor" />
+              </KeyFields>
+              <OutputFields>
+                <Columns>
+                  <Column name="Description" type="text" context="Take from Descriptions" />
+                  <Column name="-1" type="combobox" />
+                  <Column name="tile" type="combobox" />
+                  <Column name="+1" type="combobox" />
+                </Columns>
+                <Data>
+                  <r>
+                    <c />
+                    <c>[none]</c>
+                    <c>above</c>
+                    <c>[none]</c>
+                  </r>
+                  <r>
+                    <c />
+                    <c>left</c>
+                    <c>tile</c>
+                    <c>right</c>
+                  </r>
+                  <r>
+                    <c />
+                    <c>[none]</c>
+                    <c>below</c>
+                    <c>[none]</c>
+                  </r>
+                </Data>
+              </OutputFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxArrange" />
+        </Node>
+        <Node ToolID="382">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+            <Position x="1254" y="582" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <GroupFields>
+                <Field field="coor" />
+                <Field field="X" />
+                <Field field="Y" />
+                <Field field="tile" />
+              </GroupFields>
+              <HeaderField field="adj_label" />
+              <DataField field="adj_tile" />
+              <Methods>
+                <Method method="First" />
+                <Separator>,</Separator>
+                <FieldSize value="2048" />
+              </Methods>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="coor" size="12" source="CrossTab:Group:First:" type="V_WString" />
+                <Field name="X" source="CrossTab:Group:First:" type="Int16" />
+                <Field name="Y" source="CrossTab:Group:First:" type="Int16" />
+                <Field name="tile" size="1" source="CrossTab:Group:First:" type="V_String" />
+                <Field name="above" size="1" source="CrossTab:Header:adj_label:above:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+                <Field name="below" size="1" source="CrossTab:Header:adj_label:below:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+                <Field name="left" size="1" source="CrossTab:Header:adj_label:left:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+                <Field name="right" size="1" source="CrossTab:Header:adj_label:right:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+        </Node>
+        <Node ToolID="383">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1062" y="870" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>([adj_label] = "above" &amp;&amp; [adj_tile] in ('.','|','F','7'))
+||
+([adj_label] = "below" &amp;&amp; [adj_tile] in ('.','|','L','J'))
+||
+([adj_label] = "left" &amp;&amp; [adj_tile] in ('.','-','F','L'))
+||
+([adj_label] = "right" &amp;&amp; [adj_tile] in ('.','-','7','J'))</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>([adj_label] = "above" &amp;&amp; [adj_tile] in ('.','|','F','7'))
+||
+([adj_label] = "be...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="385">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1446" y="810" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="X" action="GroupBy" rename="X" />
+                <SummarizeField field="Y" action="GroupBy" rename="Y" />
+                <SummarizeField field="adj_label" action="Count" rename="Count" />
+                <SummarizeField field="adj_label" action="Concat" rename="Concat_adj_label">
+                  <Concat_Start />
+                  <Separator>,</Separator>
+                  <Concat_End />
+                </SummarizeField>
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="386">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1542" y="810" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>=</Operator>
+                <Field>Count</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:23:08</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>2</Operand>
+                  <StartDate>2026-12-16 10:23:08</StartDate>
+                  <EndDate>2026-12-16 10:23:08</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Count] = 2</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="387">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1638" y="810" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Switch([Concat_adj_label],NULL(),&#xA;'above,below','|',&#xA;'above,left','J',&#xA;'above,right','L',&#xA;'below,left','7',&#xA;'below,right','F',&#xA;'left,right','-')" field="tile" size="1" type="V_String" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>tile = Switch([Concat_adj_label],NULL(),
+'above,below','|',
+'above,left','J',
+'a...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="388">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1734" y="690" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="coor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="coor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_tile" selected="False" input="Left_" />
+                    <SelectField field="Right_coor" selected="False" rename="Right_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="False" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="False" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_Count" selected="False" input="Right_" />
+                    <SelectField field="Right_Concat_adj_label" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="389">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="1830" y="690" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="390">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1254" y="810" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="coor" selected="True" />
+                <SelectField field="X" selected="True" />
+                <SelectField field="Y" selected="True" />
+                <SelectField field="adj_label" selected="True" />
+                <SelectField field="adj_tile" selected="True" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="391">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1158" y="822" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>!=</Operator>
+                <Field>adj_tile</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:32:23</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <StartDate>2026-12-16 10:32:23</StartDate>
+                  <EndDate>2026-12-16 10:32:23</EndDate>
+                  <Operand>.</Operand>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[adj_tile] != "."</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="392">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1926" y="714" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="coor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="coor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_tile" selected="False" input="Left_" />
+                    <SelectField field="Right_coor" selected="False" rename="Right_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="False" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="False" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_Count" selected="False" input="Right_" />
+                    <SelectField field="Right_Concat_adj_label" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="393">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="2022" y="714" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="394">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1734" y="786" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="coor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="coor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Right_coor" selected="True" rename="Right_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="True" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="True" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_Count" selected="True" rename="Right_Count" input="Right_" />
+                    <SelectField field="Right_Concat_adj_label" selected="True" rename="Right_Concat_adj_label" input="Right_" />
+                    <SelectField field="Right_tile" selected="True" rename="Right_tile" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="395">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="1350" y="810" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="coor" order="Ascending" />
+                <Field field="adj_label" order="Ascending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>coor - Ascending
+adj_label - Ascending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="396">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="1350" y="894" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="coor" order="Ascending" />
+                <Field field="adj_label" order="Ascending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>coor - Ascending
+adj_label - Ascending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="397">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1470" y="582" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_8ee782e6d3284d27b97e43c7cf252376~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="398">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1446" y="894" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="X" action="GroupBy" rename="X" />
+                <SummarizeField field="Y" action="GroupBy" rename="Y" />
+                <SummarizeField field="adj_label" action="Count" rename="Count" />
+                <SummarizeField field="adj_label" action="Concat" rename="Concat_adj_label">
+                  <Concat_Start />
+                  <Separator>,</Separator>
+                  <Concat_End />
+                </SummarizeField>
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="399">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1542" y="894" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>=</Operator>
+                <Field>Count</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:23:08</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>2</Operand>
+                  <StartDate>2026-12-16 10:23:08</StartDate>
+                  <EndDate>2026-12-16 10:23:08</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Count] = 2</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="400">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1638" y="894" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Switch([Concat_adj_label],NULL(),&#xA;'above,below','|',&#xA;'above,left','J',&#xA;'above,right','L',&#xA;'below,left','7',&#xA;'below,right','F',&#xA;'left,right','-')" field="tile" size="1" type="V_String" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>tile = Switch([Concat_adj_label],NULL(),
+'above,below','|',
+'above,left','J',
+'a...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="401">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1254" y="894" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="coor" selected="True" />
+                <SelectField field="X" selected="True" />
+                <SelectField field="Y" selected="True" />
+                <SelectField field="adj_label" selected="True" />
+                <SelectField field="adj_tile" selected="True" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="403">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="834" y="749" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>([adj_label] = "above" &amp;&amp; [tile] in ('|','L','J'))
+||
+([adj_label] = "below" &amp;&amp; [tile] in ('|','7','F'))
+||
+([adj_label] = "left" &amp;&amp; [tile] in ('-','J','7'))
+||
+([adj_label] = "right" &amp;&amp; [tile] in ('-','F','L'))</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>([adj_label] = "above" &amp;&amp; [tile] in ('|','L','J'))
+||
+([adj_label] = "below" &amp;&amp; ...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="404">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="846" y="702" width="100" height="40" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text>Valid next positions for tile</Text>
+              <Font name="Arial" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="0" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="405">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="618" y="654" width="348" height="35" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text>Build a circuit</Text>
+              <Font name="Arial" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="0" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="406">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1086" y="726" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_b0b39869fea04b95a223cf209ab7d5f2~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="407">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.MakeGroup.MakeGroup">
+            <Position x="1206" y="654" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Key1st>coor</Key1st>
+              <Key2nd>adj_coor</Key2nd>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMakeGroup" />
+        </Node>
+        <Node ToolID="408">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1494" y="666" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_080dfec4906949d2a8148deb263f594d~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="409">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1302" y="666" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Key" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="coor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="410">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1242" y="738" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="coor" action="Count" rename="Count" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="411">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.FindReplace.FindReplace">
+            <Position x="1398" y="666" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FieldFind>coor</FieldFind>
+              <FieldSearch>coor</FieldSearch>
+              <ReplaceFoundField>coor</ReplaceFoundField>
+              <FindMode>FindWhole</FindMode>
+              <NoCase value="False" />
+              <MatchWholeWord value="False" />
+              <ReplaceMode>Append</ReplaceMode>
+              <ReplaceMultipleFound value="True" />
+              <ReplaceAppendFields>
+                <Field field="Count" />
+              </ReplaceAppendFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFindReplace" />
+        </Node>
+        <Node ToolID="412">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1146" y="738" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="adj_coor" action="GroupBy" rename="adj_coor" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="413">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.CreatePoints.CreatePoints">
+            <Position x="1602" y="582" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Fields fieldX="X" fieldY="Y" />
+              <Mode>Int</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxCreatePoints" />
+        </Node>
+        <Node ToolID="414">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1722" y="582" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_98ee293891a342be9327920628c1ca00~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Map</DefaultTab>
+                  <Hints>
+                    <Map>
+                      <BaseMap>[No Base Map]</BaseMap>
+                    </Map>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="282">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1218" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_ed93df0c7ee54d03adef1c3e3d08b0d7~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="355">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="738" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_84ec950ae76b4c30963e6e4722b35362~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="361">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+        <Position x="450" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupFields>
+            <Field field="Y" />
+          </GroupFields>
+          <HeaderField field="X" />
+          <DataField field="tile" />
+          <Methods>
+            <Method method="First" />
+            <Separator>,</Separator>
+            <FieldSize value="2048" />
+          </Methods>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Y" source="CrossTab:Group:First:" type="Int16" />
+            <Field name="0" size="1" source="CrossTab:Header:X:0:First:(Multiple Sources)" type="V_String" />
+            <Field name="1" size="1" source="CrossTab:Header:X:1:First:(Multiple Sources)" type="V_String" />
+            <Field name="2" size="1" source="CrossTab:Header:X:2:First:(Multiple Sources)" type="V_String" />
+            <Field name="3" size="1" source="CrossTab:Header:X:3:First:(Multiple Sources)" type="V_String" />
+            <Field name="4" size="1" source="CrossTab:Header:X:4:First:(Multiple Sources)" type="V_String" />
+            <Field name="5" size="1" source="CrossTab:Header:X:5:First:(Multiple Sources)" type="V_String" />
+            <Field name="6" size="1" source="CrossTab:Header:X:6:First:(Multiple Sources)" type="V_String" />
+            <Field name="7" size="1" source="CrossTab:Header:X:7:First:(Multiple Sources)" type="V_String" />
+            <Field name="8" size="1" source="CrossTab:Header:X:8:First:(Multiple Sources)" type="V_String" />
+            <Field name="9" size="1" source="CrossTab:Header:X:9:First:(Multiple Sources)" type="V_String" />
+            <Field name="10" size="1" source="CrossTab:Header:X:10:First:(Multiple Sources)" type="V_String" />
+            <Field name="11" size="1" source="CrossTab:Header:X:11:First:(Multiple Sources)" type="V_String" />
+            <Field name="12" size="1" source="CrossTab:Header:X:12:First:(Multiple Sources)" type="V_String" />
+            <Field name="13" size="1" source="CrossTab:Header:X:13:First:(Multiple Sources)" type="V_String" />
+            <Field name="14" size="1" source="CrossTab:Header:X:14:First:(Multiple Sources)" type="V_String" />
+            <Field name="15" size="1" source="CrossTab:Header:X:15:First:(Multiple Sources)" type="V_String" />
+            <Field name="16" size="1" source="CrossTab:Header:X:16:First:(Multiple Sources)" type="V_String" />
+            <Field name="17" size="1" source="CrossTab:Header:X:17:First:(Multiple Sources)" type="V_String" />
+            <Field name="18" size="1" source="CrossTab:Header:X:18:First:(Multiple Sources)" type="V_String" />
+            <Field name="19" size="1" source="CrossTab:Header:X:19:First:(Multiple Sources)" type="V_String" />
+            <Field name="20" size="1" source="CrossTab:Header:X:20:First:(Multiple Sources)" type="V_String" />
+            <Field name="21" size="1" source="CrossTab:Header:X:21:First:(Multiple Sources)" type="V_String" />
+            <Field name="22" size="1" source="CrossTab:Header:X:22:First:(Multiple Sources)" type="V_String" />
+            <Field name="23" size="1" source="CrossTab:Header:X:23:First:(Multiple Sources)" type="V_String" />
+            <Field name="24" size="1" source="CrossTab:Header:X:24:First:(Multiple Sources)" type="V_String" />
+            <Field name="25" size="1" source="CrossTab:Header:X:25:First:(Multiple Sources)" type="V_String" />
+            <Field name="26" size="1" source="CrossTab:Header:X:26:First:(Multiple Sources)" type="V_String" />
+            <Field name="27" size="1" source="CrossTab:Header:X:27:First:(Multiple Sources)" type="V_String" />
+            <Field name="28" size="1" source="CrossTab:Header:X:28:First:(Multiple Sources)" type="V_String" />
+            <Field name="29" size="1" source="CrossTab:Header:X:29:First:(Multiple Sources)" type="V_String" />
+            <Field name="30" size="1" source="CrossTab:Header:X:30:First:(Multiple Sources)" type="V_String" />
+            <Field name="31" size="1" source="CrossTab:Header:X:31:First:(Multiple Sources)" type="V_String" />
+            <Field name="32" size="1" source="CrossTab:Header:X:32:First:(Multiple Sources)" type="V_String" />
+            <Field name="33" size="1" source="CrossTab:Header:X:33:First:(Multiple Sources)" type="V_String" />
+            <Field name="34" size="1" source="CrossTab:Header:X:34:First:(Multiple Sources)" type="V_String" />
+            <Field name="35" size="1" source="CrossTab:Header:X:35:First:(Multiple Sources)" type="V_String" />
+            <Field name="36" size="1" source="CrossTab:Header:X:36:First:(Multiple Sources)" type="V_String" />
+            <Field name="37" size="1" source="CrossTab:Header:X:37:First:(Multiple Sources)" type="V_String" />
+            <Field name="38" size="1" source="CrossTab:Header:X:38:First:(Multiple Sources)" type="V_String" />
+            <Field name="39" size="1" source="CrossTab:Header:X:39:First:(Multiple Sources)" type="V_String" />
+            <Field name="40" size="1" source="CrossTab:Header:X:40:First:(Multiple Sources)" type="V_String" />
+            <Field name="41" size="1" source="CrossTab:Header:X:41:First:(Multiple Sources)" type="V_String" />
+            <Field name="42" size="1" source="CrossTab:Header:X:42:First:(Multiple Sources)" type="V_String" />
+            <Field name="43" size="1" source="CrossTab:Header:X:43:First:(Multiple Sources)" type="V_String" />
+            <Field name="44" size="1" source="CrossTab:Header:X:44:First:(Multiple Sources)" type="V_String" />
+            <Field name="45" size="1" source="CrossTab:Header:X:45:First:(Multiple Sources)" type="V_String" />
+            <Field name="46" size="1" source="CrossTab:Header:X:46:First:(Multiple Sources)" type="V_String" />
+            <Field name="47" size="1" source="CrossTab:Header:X:47:First:(Multiple Sources)" type="V_String" />
+            <Field name="48" size="1" source="CrossTab:Header:X:48:First:(Multiple Sources)" type="V_String" />
+            <Field name="49" size="1" source="CrossTab:Header:X:49:First:(Multiple Sources)" type="V_String" />
+            <Field name="50" size="1" source="CrossTab:Header:X:50:First:(Multiple Sources)" type="V_String" />
+            <Field name="51" size="1" source="CrossTab:Header:X:51:First:(Multiple Sources)" type="V_String" />
+            <Field name="52" size="1" source="CrossTab:Header:X:52:First:(Multiple Sources)" type="V_String" />
+            <Field name="53" size="1" source="CrossTab:Header:X:53:First:(Multiple Sources)" type="V_String" />
+            <Field name="54" size="1" source="CrossTab:Header:X:54:First:(Multiple Sources)" type="V_String" />
+            <Field name="55" size="1" source="CrossTab:Header:X:55:First:(Multiple Sources)" type="V_String" />
+            <Field name="56" size="1" source="CrossTab:Header:X:56:First:(Multiple Sources)" type="V_String" />
+            <Field name="57" size="1" source="CrossTab:Header:X:57:First:(Multiple Sources)" type="V_String" />
+            <Field name="58" size="1" source="CrossTab:Header:X:58:First:(Multiple Sources)" type="V_String" />
+            <Field name="59" size="1" source="CrossTab:Header:X:59:First:(Multiple Sources)" type="V_String" />
+            <Field name="60" size="1" source="CrossTab:Header:X:60:First:(Multiple Sources)" type="V_String" />
+            <Field name="61" size="1" source="CrossTab:Header:X:61:First:(Multiple Sources)" type="V_String" />
+            <Field name="62" size="1" source="CrossTab:Header:X:62:First:(Multiple Sources)" type="V_String" />
+            <Field name="63" size="1" source="CrossTab:Header:X:63:First:(Multiple Sources)" type="V_String" />
+            <Field name="64" size="1" source="CrossTab:Header:X:64:First:(Multiple Sources)" type="V_String" />
+            <Field name="65" size="1" source="CrossTab:Header:X:65:First:(Multiple Sources)" type="V_String" />
+            <Field name="66" size="1" source="CrossTab:Header:X:66:First:(Multiple Sources)" type="V_String" />
+            <Field name="67" size="1" source="CrossTab:Header:X:67:First:(Multiple Sources)" type="V_String" />
+            <Field name="68" size="1" source="CrossTab:Header:X:68:First:(Multiple Sources)" type="V_String" />
+            <Field name="69" size="1" source="CrossTab:Header:X:69:First:(Multiple Sources)" type="V_String" />
+            <Field name="70" size="1" source="CrossTab:Header:X:70:First:(Multiple Sources)" type="V_String" />
+            <Field name="71" size="1" source="CrossTab:Header:X:71:First:(Multiple Sources)" type="V_String" />
+            <Field name="72" size="1" source="CrossTab:Header:X:72:First:(Multiple Sources)" type="V_String" />
+            <Field name="73" size="1" source="CrossTab:Header:X:73:First:(Multiple Sources)" type="V_String" />
+            <Field name="74" size="1" source="CrossTab:Header:X:74:First:(Multiple Sources)" type="V_String" />
+            <Field name="75" size="1" source="CrossTab:Header:X:75:First:(Multiple Sources)" type="V_String" />
+            <Field name="76" size="1" source="CrossTab:Header:X:76:First:(Multiple Sources)" type="V_String" />
+            <Field name="77" size="1" source="CrossTab:Header:X:77:First:(Multiple Sources)" type="V_String" />
+            <Field name="78" size="1" source="CrossTab:Header:X:78:First:(Multiple Sources)" type="V_String" />
+            <Field name="79" size="1" source="CrossTab:Header:X:79:First:(Multiple Sources)" type="V_String" />
+            <Field name="80" size="1" source="CrossTab:Header:X:80:First:(Multiple Sources)" type="V_String" />
+            <Field name="81" size="1" source="CrossTab:Header:X:81:First:(Multiple Sources)" type="V_String" />
+            <Field name="82" size="1" source="CrossTab:Header:X:82:First:(Multiple Sources)" type="V_String" />
+            <Field name="83" size="1" source="CrossTab:Header:X:83:First:(Multiple Sources)" type="V_String" />
+            <Field name="84" size="1" source="CrossTab:Header:X:84:First:(Multiple Sources)" type="V_String" />
+            <Field name="85" size="1" source="CrossTab:Header:X:85:First:(Multiple Sources)" type="V_String" />
+            <Field name="86" size="1" source="CrossTab:Header:X:86:First:(Multiple Sources)" type="V_String" />
+            <Field name="87" size="1" source="CrossTab:Header:X:87:First:(Multiple Sources)" type="V_String" />
+            <Field name="88" size="1" source="CrossTab:Header:X:88:First:(Multiple Sources)" type="V_String" />
+            <Field name="89" size="1" source="CrossTab:Header:X:89:First:(Multiple Sources)" type="V_String" />
+            <Field name="90" size="1" source="CrossTab:Header:X:90:First:(Multiple Sources)" type="V_String" />
+            <Field name="91" size="1" source="CrossTab:Header:X:91:First:(Multiple Sources)" type="V_String" />
+            <Field name="92" size="1" source="CrossTab:Header:X:92:First:(Multiple Sources)" type="V_String" />
+            <Field name="93" size="1" source="CrossTab:Header:X:93:First:(Multiple Sources)" type="V_String" />
+            <Field name="94" size="1" source="CrossTab:Header:X:94:First:(Multiple Sources)" type="V_String" />
+            <Field name="95" size="1" source="CrossTab:Header:X:95:First:(Multiple Sources)" type="V_String" />
+            <Field name="96" size="1" source="CrossTab:Header:X:96:First:(Multiple Sources)" type="V_String" />
+            <Field name="97" size="1" source="CrossTab:Header:X:97:First:(Multiple Sources)" type="V_String" />
+            <Field name="98" size="1" source="CrossTab:Header:X:98:First:(Multiple Sources)" type="V_String" />
+            <Field name="99" size="1" source="CrossTab:Header:X:99:First:(Multiple Sources)" type="V_String" />
+            <Field name="100" size="1" source="CrossTab:Header:X:100:First:(Multiple Sources)" type="V_String" />
+            <Field name="101" size="1" source="CrossTab:Header:X:101:First:(Multiple Sources)" type="V_String" />
+            <Field name="102" size="1" source="CrossTab:Header:X:102:First:(Multiple Sources)" type="V_String" />
+            <Field name="103" size="1" source="CrossTab:Header:X:103:First:(Multiple Sources)" type="V_String" />
+            <Field name="104" size="1" source="CrossTab:Header:X:104:First:(Multiple Sources)" type="V_String" />
+            <Field name="105" size="1" source="CrossTab:Header:X:105:First:(Multiple Sources)" type="V_String" />
+            <Field name="106" size="1" source="CrossTab:Header:X:106:First:(Multiple Sources)" type="V_String" />
+            <Field name="107" size="1" source="CrossTab:Header:X:107:First:(Multiple Sources)" type="V_String" />
+            <Field name="108" size="1" source="CrossTab:Header:X:108:First:(Multiple Sources)" type="V_String" />
+            <Field name="109" size="1" source="CrossTab:Header:X:109:First:(Multiple Sources)" type="V_String" />
+            <Field name="110" size="1" source="CrossTab:Header:X:110:First:(Multiple Sources)" type="V_String" />
+            <Field name="111" size="1" source="CrossTab:Header:X:111:First:(Multiple Sources)" type="V_String" />
+            <Field name="112" size="1" source="CrossTab:Header:X:112:First:(Multiple Sources)" type="V_String" />
+            <Field name="113" size="1" source="CrossTab:Header:X:113:First:(Multiple Sources)" type="V_String" />
+            <Field name="114" size="1" source="CrossTab:Header:X:114:First:(Multiple Sources)" type="V_String" />
+            <Field name="115" size="1" source="CrossTab:Header:X:115:First:(Multiple Sources)" type="V_String" />
+            <Field name="116" size="1" source="CrossTab:Header:X:116:First:(Multiple Sources)" type="V_String" />
+            <Field name="117" size="1" source="CrossTab:Header:X:117:First:(Multiple Sources)" type="V_String" />
+            <Field name="118" size="1" source="CrossTab:Header:X:118:First:(Multiple Sources)" type="V_String" />
+            <Field name="119" size="1" source="CrossTab:Header:X:119:First:(Multiple Sources)" type="V_String" />
+            <Field name="120" size="1" source="CrossTab:Header:X:120:First:(Multiple Sources)" type="V_String" />
+            <Field name="121" size="1" source="CrossTab:Header:X:121:First:(Multiple Sources)" type="V_String" />
+            <Field name="122" size="1" source="CrossTab:Header:X:122:First:(Multiple Sources)" type="V_String" />
+            <Field name="123" size="1" source="CrossTab:Header:X:123:First:(Multiple Sources)" type="V_String" />
+            <Field name="124" size="1" source="CrossTab:Header:X:124:First:(Multiple Sources)" type="V_String" />
+            <Field name="125" size="1" source="CrossTab:Header:X:125:First:(Multiple Sources)" type="V_String" />
+            <Field name="126" size="1" source="CrossTab:Header:X:126:First:(Multiple Sources)" type="V_String" />
+            <Field name="127" size="1" source="CrossTab:Header:X:127:First:(Multiple Sources)" type="V_String" />
+            <Field name="128" size="1" source="CrossTab:Header:X:128:First:(Multiple Sources)" type="V_String" />
+            <Field name="129" size="1" source="CrossTab:Header:X:129:First:(Multiple Sources)" type="V_String" />
+            <Field name="130" size="1" source="CrossTab:Header:X:130:First:(Multiple Sources)" type="V_String" />
+            <Field name="131" size="1" source="CrossTab:Header:X:131:First:(Multiple Sources)" type="V_String" />
+            <Field name="132" size="1" source="CrossTab:Header:X:132:First:(Multiple Sources)" type="V_String" />
+            <Field name="133" size="1" source="CrossTab:Header:X:133:First:(Multiple Sources)" type="V_String" />
+            <Field name="134" size="1" source="CrossTab:Header:X:134:First:(Multiple Sources)" type="V_String" />
+            <Field name="135" size="1" source="CrossTab:Header:X:135:First:(Multiple Sources)" type="V_String" />
+            <Field name="136" size="1" source="CrossTab:Header:X:136:First:(Multiple Sources)" type="V_String" />
+            <Field name="137" size="1" source="CrossTab:Header:X:137:First:(Multiple Sources)" type="V_String" />
+            <Field name="138" size="1" source="CrossTab:Header:X:138:First:(Multiple Sources)" type="V_String" />
+            <Field name="139" size="1" source="CrossTab:Header:X:139:First:(Multiple Sources)" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+    </Node>
+    <Node ToolID="362">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="546" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="Y" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Y - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="363">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="642" y="234" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>C:\ProgramData\Alteryx\Engine\Engine_23800_8a3b34ae87dc4c308eee540b1d181b3e_\Engine_23800_4d0d619ca3d84fa8b917d68d6a94e060~.yxdb</TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="370">
+      <GuiSettings Plugin="Day9_Iterative.yxmc">
+        <Position x="246" y="318" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Value name="Input.Input331"><![CDATA[coor=coor
+X=X
+Y=Y
+tile=tile
+]]></Value>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name>Day9_Iterative (356)</Name>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings Macro="C:\git\AdventOfCode\AOC_2026\BaseA\Day9_Iterative.yxmc" />
+    </Node>
+    <Node ToolID="371">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+        <Position x="1350" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <GroupFields>
+            <Field field="Y" />
+          </GroupFields>
+          <HeaderField field="X" />
+          <DataField field="tile" />
+          <Methods>
+            <Method method="First" />
+            <Separator>,</Separator>
+            <FieldSize value="2048" />
+          </Methods>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Y" source="CrossTab:Group:First:" type="Int16" />
+            <Field name="0" size="1" source="CrossTab:Header:X:0:First:(Multiple Sources)" type="V_String" />
+            <Field name="1" size="1" source="CrossTab:Header:X:1:First:(Multiple Sources)" type="V_String" />
+            <Field name="2" size="1" source="CrossTab:Header:X:2:First:(Multiple Sources)" type="V_String" />
+            <Field name="3" size="1" source="CrossTab:Header:X:3:First:(Multiple Sources)" type="V_String" />
+            <Field name="4" size="1" source="CrossTab:Header:X:4:First:(Multiple Sources)" type="V_String" />
+            <Field name="5" size="1" source="CrossTab:Header:X:5:First:(Multiple Sources)" type="V_String" />
+            <Field name="6" size="1" source="CrossTab:Header:X:6:First:(Multiple Sources)" type="V_String" />
+            <Field name="7" size="1" source="CrossTab:Header:X:7:First:(Multiple Sources)" type="V_String" />
+            <Field name="8" size="1" source="CrossTab:Header:X:8:First:(Multiple Sources)" type="V_String" />
+            <Field name="9" size="1" source="CrossTab:Header:X:9:First:(Multiple Sources)" type="V_String" />
+            <Field name="10" size="1" source="CrossTab:Header:X:10:First:(Multiple Sources)" type="V_String" />
+            <Field name="11" size="1" source="CrossTab:Header:X:11:First:(Multiple Sources)" type="V_String" />
+            <Field name="12" size="1" source="CrossTab:Header:X:12:First:(Multiple Sources)" type="V_String" />
+            <Field name="13" size="1" source="CrossTab:Header:X:13:First:(Multiple Sources)" type="V_String" />
+            <Field name="14" size="1" source="CrossTab:Header:X:14:First:(Multiple Sources)" type="V_String" />
+            <Field name="15" size="1" source="CrossTab:Header:X:15:First:(Multiple Sources)" type="V_String" />
+            <Field name="16" size="1" source="CrossTab:Header:X:16:First:(Multiple Sources)" type="V_String" />
+            <Field name="17" size="1" source="CrossTab:Header:X:17:First:(Multiple Sources)" type="V_String" />
+            <Field name="18" size="1" source="CrossTab:Header:X:18:First:(Multiple Sources)" type="V_String" />
+            <Field name="19" size="1" source="CrossTab:Header:X:19:First:(Multiple Sources)" type="V_String" />
+            <Field name="20" size="1" source="CrossTab:Header:X:20:First:(Multiple Sources)" type="V_String" />
+            <Field name="21" size="1" source="CrossTab:Header:X:21:First:(Multiple Sources)" type="V_String" />
+            <Field name="22" size="1" source="CrossTab:Header:X:22:First:(Multiple Sources)" type="V_String" />
+            <Field name="23" size="1" source="CrossTab:Header:X:23:First:(Multiple Sources)" type="V_String" />
+            <Field name="24" size="1" source="CrossTab:Header:X:24:First:(Multiple Sources)" type="V_String" />
+            <Field name="25" size="1" source="CrossTab:Header:X:25:First:(Multiple Sources)" type="V_String" />
+            <Field name="26" size="1" source="CrossTab:Header:X:26:First:(Multiple Sources)" type="V_String" />
+            <Field name="27" size="1" source="CrossTab:Header:X:27:First:(Multiple Sources)" type="V_String" />
+            <Field name="28" size="1" source="CrossTab:Header:X:28:First:(Multiple Sources)" type="V_String" />
+            <Field name="29" size="1" source="CrossTab:Header:X:29:First:(Multiple Sources)" type="V_String" />
+            <Field name="30" size="1" source="CrossTab:Header:X:30:First:(Multiple Sources)" type="V_String" />
+            <Field name="31" size="1" source="CrossTab:Header:X:31:First:(Multiple Sources)" type="V_String" />
+            <Field name="32" size="1" source="CrossTab:Header:X:32:First:(Multiple Sources)" type="V_String" />
+            <Field name="33" size="1" source="CrossTab:Header:X:33:First:(Multiple Sources)" type="V_String" />
+            <Field name="34" size="1" source="CrossTab:Header:X:34:First:(Multiple Sources)" type="V_String" />
+            <Field name="35" size="1" source="CrossTab:Header:X:35:First:(Multiple Sources)" type="V_String" />
+            <Field name="36" size="1" source="CrossTab:Header:X:36:First:(Multiple Sources)" type="V_String" />
+            <Field name="37" size="1" source="CrossTab:Header:X:37:First:(Multiple Sources)" type="V_String" />
+            <Field name="38" size="1" source="CrossTab:Header:X:38:First:(Multiple Sources)" type="V_String" />
+            <Field name="39" size="1" source="CrossTab:Header:X:39:First:(Multiple Sources)" type="V_String" />
+            <Field name="40" size="1" source="CrossTab:Header:X:40:First:(Multiple Sources)" type="V_String" />
+            <Field name="41" size="1" source="CrossTab:Header:X:41:First:(Multiple Sources)" type="V_String" />
+            <Field name="42" size="1" source="CrossTab:Header:X:42:First:(Multiple Sources)" type="V_String" />
+            <Field name="43" size="1" source="CrossTab:Header:X:43:First:(Multiple Sources)" type="V_String" />
+            <Field name="44" size="1" source="CrossTab:Header:X:44:First:(Multiple Sources)" type="V_String" />
+            <Field name="45" size="1" source="CrossTab:Header:X:45:First:(Multiple Sources)" type="V_String" />
+            <Field name="46" size="1" source="CrossTab:Header:X:46:First:(Multiple Sources)" type="V_String" />
+            <Field name="47" size="1" source="CrossTab:Header:X:47:First:(Multiple Sources)" type="V_String" />
+            <Field name="48" size="1" source="CrossTab:Header:X:48:First:(Multiple Sources)" type="V_String" />
+            <Field name="49" size="1" source="CrossTab:Header:X:49:First:(Multiple Sources)" type="V_String" />
+            <Field name="50" size="1" source="CrossTab:Header:X:50:First:(Multiple Sources)" type="V_String" />
+            <Field name="51" size="1" source="CrossTab:Header:X:51:First:(Multiple Sources)" type="V_String" />
+            <Field name="52" size="1" source="CrossTab:Header:X:52:First:(Multiple Sources)" type="V_String" />
+            <Field name="53" size="1" source="CrossTab:Header:X:53:First:(Multiple Sources)" type="V_String" />
+            <Field name="54" size="1" source="CrossTab:Header:X:54:First:(Multiple Sources)" type="V_String" />
+            <Field name="55" size="1" source="CrossTab:Header:X:55:First:(Multiple Sources)" type="V_String" />
+            <Field name="56" size="1" source="CrossTab:Header:X:56:First:(Multiple Sources)" type="V_String" />
+            <Field name="57" size="1" source="CrossTab:Header:X:57:First:(Multiple Sources)" type="V_String" />
+            <Field name="58" size="1" source="CrossTab:Header:X:58:First:(Multiple Sources)" type="V_String" />
+            <Field name="59" size="1" source="CrossTab:Header:X:59:First:(Multiple Sources)" type="V_String" />
+            <Field name="60" size="1" source="CrossTab:Header:X:60:First:(Multiple Sources)" type="V_String" />
+            <Field name="61" size="1" source="CrossTab:Header:X:61:First:(Multiple Sources)" type="V_String" />
+            <Field name="62" size="1" source="CrossTab:Header:X:62:First:(Multiple Sources)" type="V_String" />
+            <Field name="63" size="1" source="CrossTab:Header:X:63:First:(Multiple Sources)" type="V_String" />
+            <Field name="64" size="1" source="CrossTab:Header:X:64:First:(Multiple Sources)" type="V_String" />
+            <Field name="65" size="1" source="CrossTab:Header:X:65:First:(Multiple Sources)" type="V_String" />
+            <Field name="66" size="1" source="CrossTab:Header:X:66:First:(Multiple Sources)" type="V_String" />
+            <Field name="67" size="1" source="CrossTab:Header:X:67:First:(Multiple Sources)" type="V_String" />
+            <Field name="68" size="1" source="CrossTab:Header:X:68:First:(Multiple Sources)" type="V_String" />
+            <Field name="69" size="1" source="CrossTab:Header:X:69:First:(Multiple Sources)" type="V_String" />
+            <Field name="70" size="1" source="CrossTab:Header:X:70:First:(Multiple Sources)" type="V_String" />
+            <Field name="71" size="1" source="CrossTab:Header:X:71:First:(Multiple Sources)" type="V_String" />
+            <Field name="72" size="1" source="CrossTab:Header:X:72:First:(Multiple Sources)" type="V_String" />
+            <Field name="73" size="1" source="CrossTab:Header:X:73:First:(Multiple Sources)" type="V_String" />
+            <Field name="74" size="1" source="CrossTab:Header:X:74:First:(Multiple Sources)" type="V_String" />
+            <Field name="75" size="1" source="CrossTab:Header:X:75:First:(Multiple Sources)" type="V_String" />
+            <Field name="76" size="1" source="CrossTab:Header:X:76:First:(Multiple Sources)" type="V_String" />
+            <Field name="77" size="1" source="CrossTab:Header:X:77:First:(Multiple Sources)" type="V_String" />
+            <Field name="78" size="1" source="CrossTab:Header:X:78:First:(Multiple Sources)" type="V_String" />
+            <Field name="79" size="1" source="CrossTab:Header:X:79:First:(Multiple Sources)" type="V_String" />
+            <Field name="80" size="1" source="CrossTab:Header:X:80:First:(Multiple Sources)" type="V_String" />
+            <Field name="81" size="1" source="CrossTab:Header:X:81:First:(Multiple Sources)" type="V_String" />
+            <Field name="82" size="1" source="CrossTab:Header:X:82:First:(Multiple Sources)" type="V_String" />
+            <Field name="83" size="1" source="CrossTab:Header:X:83:First:(Multiple Sources)" type="V_String" />
+            <Field name="84" size="1" source="CrossTab:Header:X:84:First:(Multiple Sources)" type="V_String" />
+            <Field name="85" size="1" source="CrossTab:Header:X:85:First:(Multiple Sources)" type="V_String" />
+            <Field name="86" size="1" source="CrossTab:Header:X:86:First:(Multiple Sources)" type="V_String" />
+            <Field name="87" size="1" source="CrossTab:Header:X:87:First:(Multiple Sources)" type="V_String" />
+            <Field name="88" size="1" source="CrossTab:Header:X:88:First:(Multiple Sources)" type="V_String" />
+            <Field name="89" size="1" source="CrossTab:Header:X:89:First:(Multiple Sources)" type="V_String" />
+            <Field name="90" size="1" source="CrossTab:Header:X:90:First:(Multiple Sources)" type="V_String" />
+            <Field name="91" size="1" source="CrossTab:Header:X:91:First:(Multiple Sources)" type="V_String" />
+            <Field name="92" size="1" source="CrossTab:Header:X:92:First:(Multiple Sources)" type="V_String" />
+            <Field name="93" size="1" source="CrossTab:Header:X:93:First:(Multiple Sources)" type="V_String" />
+            <Field name="94" size="1" source="CrossTab:Header:X:94:First:(Multiple Sources)" type="V_String" />
+            <Field name="95" size="1" source="CrossTab:Header:X:95:First:(Multiple Sources)" type="V_String" />
+            <Field name="96" size="1" source="CrossTab:Header:X:96:First:(Multiple Sources)" type="V_String" />
+            <Field name="97" size="1" source="CrossTab:Header:X:97:First:(Multiple Sources)" type="V_String" />
+            <Field name="98" size="1" source="CrossTab:Header:X:98:First:(Multiple Sources)" type="V_String" />
+            <Field name="99" size="1" source="CrossTab:Header:X:99:First:(Multiple Sources)" type="V_String" />
+            <Field name="100" size="1" source="CrossTab:Header:X:100:First:(Multiple Sources)" type="V_String" />
+            <Field name="101" size="1" source="CrossTab:Header:X:101:First:(Multiple Sources)" type="V_String" />
+            <Field name="102" size="1" source="CrossTab:Header:X:102:First:(Multiple Sources)" type="V_String" />
+            <Field name="103" size="1" source="CrossTab:Header:X:103:First:(Multiple Sources)" type="V_String" />
+            <Field name="104" size="1" source="CrossTab:Header:X:104:First:(Multiple Sources)" type="V_String" />
+            <Field name="105" size="1" source="CrossTab:Header:X:105:First:(Multiple Sources)" type="V_String" />
+            <Field name="106" size="1" source="CrossTab:Header:X:106:First:(Multiple Sources)" type="V_String" />
+            <Field name="107" size="1" source="CrossTab:Header:X:107:First:(Multiple Sources)" type="V_String" />
+            <Field name="108" size="1" source="CrossTab:Header:X:108:First:(Multiple Sources)" type="V_String" />
+            <Field name="109" size="1" source="CrossTab:Header:X:109:First:(Multiple Sources)" type="V_String" />
+            <Field name="110" size="1" source="CrossTab:Header:X:110:First:(Multiple Sources)" type="V_String" />
+            <Field name="111" size="1" source="CrossTab:Header:X:111:First:(Multiple Sources)" type="V_String" />
+            <Field name="112" size="1" source="CrossTab:Header:X:112:First:(Multiple Sources)" type="V_String" />
+            <Field name="113" size="1" source="CrossTab:Header:X:113:First:(Multiple Sources)" type="V_String" />
+            <Field name="114" size="1" source="CrossTab:Header:X:114:First:(Multiple Sources)" type="V_String" />
+            <Field name="115" size="1" source="CrossTab:Header:X:115:First:(Multiple Sources)" type="V_String" />
+            <Field name="116" size="1" source="CrossTab:Header:X:116:First:(Multiple Sources)" type="V_String" />
+            <Field name="117" size="1" source="CrossTab:Header:X:117:First:(Multiple Sources)" type="V_String" />
+            <Field name="118" size="1" source="CrossTab:Header:X:118:First:(Multiple Sources)" type="V_String" />
+            <Field name="119" size="1" source="CrossTab:Header:X:119:First:(Multiple Sources)" type="V_String" />
+            <Field name="120" size="1" source="CrossTab:Header:X:120:First:(Multiple Sources)" type="V_String" />
+            <Field name="121" size="1" source="CrossTab:Header:X:121:First:(Multiple Sources)" type="V_String" />
+            <Field name="122" size="1" source="CrossTab:Header:X:122:First:(Multiple Sources)" type="V_String" />
+            <Field name="123" size="1" source="CrossTab:Header:X:123:First:(Multiple Sources)" type="V_String" />
+            <Field name="124" size="1" source="CrossTab:Header:X:124:First:(Multiple Sources)" type="V_String" />
+            <Field name="125" size="1" source="CrossTab:Header:X:125:First:(Multiple Sources)" type="V_String" />
+            <Field name="126" size="1" source="CrossTab:Header:X:126:First:(Multiple Sources)" type="V_String" />
+            <Field name="127" size="1" source="CrossTab:Header:X:127:First:(Multiple Sources)" type="V_String" />
+            <Field name="128" size="1" source="CrossTab:Header:X:128:First:(Multiple Sources)" type="V_String" />
+            <Field name="129" size="1" source="CrossTab:Header:X:129:First:(Multiple Sources)" type="V_String" />
+            <Field name="130" size="1" source="CrossTab:Header:X:130:First:(Multiple Sources)" type="V_String" />
+            <Field name="131" size="1" source="CrossTab:Header:X:131:First:(Multiple Sources)" type="V_String" />
+            <Field name="132" size="1" source="CrossTab:Header:X:132:First:(Multiple Sources)" type="V_String" />
+            <Field name="133" size="1" source="CrossTab:Header:X:133:First:(Multiple Sources)" type="V_String" />
+            <Field name="134" size="1" source="CrossTab:Header:X:134:First:(Multiple Sources)" type="V_String" />
+            <Field name="135" size="1" source="CrossTab:Header:X:135:First:(Multiple Sources)" type="V_String" />
+            <Field name="136" size="1" source="CrossTab:Header:X:136:First:(Multiple Sources)" type="V_String" />
+            <Field name="137" size="1" source="CrossTab:Header:X:137:First:(Multiple Sources)" type="V_String" />
+            <Field name="138" size="1" source="CrossTab:Header:X:138:First:(Multiple Sources)" type="V_String" />
+            <Field name="139" size="1" source="CrossTab:Header:X:139:First:(Multiple Sources)" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+    </Node>
+    <Node ToolID="372">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+        <Position x="1446" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <SortInfo locale="1033">
+            <Field field="Y" order="Descending" />
+          </SortInfo>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Y - Descending</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+    </Node>
+    <Node ToolID="373">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+        <Position x="1542" y="342" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <TempFile>
+          </TempFile>
+          <TempFileDataProfiling />
+          <Layout>
+            <ViewMode>Single</ViewMode>
+            <ViewSize value="100" />
+            <View1>
+              <DefaultTab>Profile</DefaultTab>
+              <Hints>
+                <Table />
+              </Hints>
+            </View1>
+            <View2 />
+          </Layout>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+    </Node>
+    <Node ToolID="368">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="942" y="222" width="156" height="24" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 368</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="True" />
+          <Folded value="True" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="284">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+            <Position x="1134" y="474" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <NumRows value="4" />
+              <Fields>
+                <Field name="adj_label" />
+                <Field name="X_offset" />
+                <Field name="Y_offset" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>above</c>
+                  <c>0</c>
+                  <c>1</c>
+                </r>
+                <r>
+                  <c>below</c>
+                  <c>0</c>
+                  <c>-1</c>
+                </r>
+                <r>
+                  <c>left</c>
+                  <c>-1</c>
+                  <c>0</c>
+                </r>
+                <r>
+                  <c>right</c>
+                  <c>1</c>
+                  <c>0</c>
+                </r>
+              </Data>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+        </Node>
+        <Node ToolID="285">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AppendFields.AppendFields">
+            <Position x="1218" y="462" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <CartesianMode>Error</CartesianMode>
+              <SelectConfiguration>
+                <Configuration outputConnection="Output">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAppendFields" />
+        </Node>
+        <Node ToolID="286">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1314" y="462" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="X+[X_offset]" field="adj_X" size="2" type="Int16" enabled="true" />
+                <FormulaField expression="Y+[Y_offset]" field="adj_Y" size="2" type="Int16" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[adj_X = X+[X_offset]
+adj_Y = Y+[Y_offset]
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="288">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1062" y="414" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>=</Operator>
+                <Field>tile</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:05:51</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>.</Operand>
+                  <StartDate>2026-12-16 10:05:51</StartDate>
+                  <EndDate>2026-12-16 10:05:51</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[tile] = "."</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="289">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="966" y="402" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="290">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="1410" y="462" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="adj_X" />
+                <Field field="adj_Y" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="X" />
+                <Field field="Y" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_X_offset" selected="False" input="Left_" />
+                    <SelectField field="Left_Y_offset" selected="False" input="Left_" />
+                    <SelectField field="Right_coor" selected="True" rename="adj_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="False" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="False" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_tile" selected="True" rename="adj_tile" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="292">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1650" y="330" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="adj_tile" action="GroupBy" rename="adj_tile" />
+                <SummarizeField field="adj_tile" action="Count" rename="Count" />
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="293">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Arrange.Arrange">
+            <Position x="1890" y="270" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <KeyFields orderChanged="False">
+                <Field name="coor" />
+              </KeyFields>
+              <OutputFields>
+                <Columns>
+                  <Column name="Description" type="text" context="Take from Descriptions" />
+                  <Column name="-1" type="combobox" />
+                  <Column name="tile" type="combobox" />
+                  <Column name="+1" type="combobox" />
+                </Columns>
+                <Data>
+                  <r>
+                    <c />
+                    <c>[none]</c>
+                    <c>above</c>
+                    <c>[none]</c>
+                  </r>
+                  <r>
+                    <c />
+                    <c>left</c>
+                    <c>tile</c>
+                    <c>right</c>
+                  </r>
+                  <r>
+                    <c />
+                    <c>[none]</c>
+                    <c>below</c>
+                    <c>[none]</c>
+                  </r>
+                </Data>
+              </OutputFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxArrange" />
+        </Node>
+        <Node ToolID="294">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+            <Position x="1794" y="270" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <GroupFields>
+                <Field field="coor" />
+                <Field field="X" />
+                <Field field="Y" />
+                <Field field="tile" />
+              </GroupFields>
+              <HeaderField field="adj_label" />
+              <DataField field="adj_tile" />
+              <Methods>
+                <Method method="First" />
+                <Separator>,</Separator>
+                <FieldSize value="2048" />
+              </Methods>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="coor" size="12" source="CrossTab:Group:First:" type="V_WString" />
+                <Field name="X" source="CrossTab:Group:First:" type="Int16" />
+                <Field name="Y" source="CrossTab:Group:First:" type="Int16" />
+                <Field name="tile" size="1" source="CrossTab:Group:First:" type="V_String" />
+                <Field name="above" size="1" source="CrossTab:Header:adj_label:above:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+                <Field name="below" size="1" source="CrossTab:Header:adj_label:below:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+                <Field name="left" size="1" source="CrossTab:Header:adj_label:left:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+                <Field name="right" size="1" source="CrossTab:Header:adj_label:right:First:File: C:\git\AdventOfCode\AOC_2026\Data\day9.txt" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+        </Node>
+        <Node ToolID="296">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1602" y="498" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Expression>([adj_label] = "above" &amp;&amp; [adj_tile] in ('.','|','F','7'))
+||
+([adj_label] = "below" &amp;&amp; [adj_tile] in ('.','|','L','J'))
+||
+([adj_label] = "left" &amp;&amp; [adj_tile] in ('.','-','F','L'))
+||
+([adj_label] = "right" &amp;&amp; [adj_tile] in ('.','-','7','J'))</Expression>
+              <Mode>Custom</Mode>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>([adj_label] = "above" &amp;&amp; [adj_tile] in ('.','|','F','7'))
+||
+([adj_label] = "be...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="297">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1206" y="534" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>!=</Operator>
+                <Field>tile</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:18:59</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <StartDate>2026-12-16 10:18:59</StartDate>
+                  <EndDate>2026-12-16 10:18:59</EndDate>
+                  <Operand>#</Operand>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[tile] != "#"</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="299">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1986" y="438" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="X" action="GroupBy" rename="X" />
+                <SummarizeField field="Y" action="GroupBy" rename="Y" />
+                <SummarizeField field="adj_label" action="Count" rename="Count" />
+                <SummarizeField field="adj_label" action="Concat" rename="Concat_adj_label">
+                  <Concat_Start />
+                  <Separator>,</Separator>
+                  <Concat_End />
+                </SummarizeField>
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="300">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="2082" y="438" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>=</Operator>
+                <Field>Count</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:23:08</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>2</Operand>
+                  <StartDate>2026-12-16 10:23:08</StartDate>
+                  <EndDate>2026-12-16 10:23:08</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Count] = 2</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="301">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="2178" y="438" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Switch([Concat_adj_label],NULL(),&#xA;'above,below','|',&#xA;'above,left','J',&#xA;'above,right','L',&#xA;'below,left','7',&#xA;'below,right','F',&#xA;'left,right','-')" field="tile" size="1" type="V_String" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>tile = Switch([Concat_adj_label],NULL(),
+'above,below','|',
+'above,left','J',
+'a...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="302">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="2274" y="378" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="coor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="coor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_tile" selected="False" input="Left_" />
+                    <SelectField field="Right_coor" selected="False" rename="Right_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="False" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="False" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_Count" selected="False" input="Right_" />
+                    <SelectField field="Right_Concat_adj_label" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="303">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="2370" y="378" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="323">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1794" y="438" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="coor" selected="True" />
+                <SelectField field="X" selected="True" />
+                <SelectField field="Y" selected="True" />
+                <SelectField field="adj_label" selected="True" />
+                <SelectField field="adj_tile" selected="True" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="324">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1698" y="450" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>!=</Operator>
+                <Field>adj_tile</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:32:23</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <StartDate>2026-12-16 10:32:23</StartDate>
+                  <EndDate>2026-12-16 10:32:23</EndDate>
+                  <Operand>.</Operand>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[adj_tile] != "."</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="330">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="2466" y="402" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="coor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="coor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_tile" selected="False" input="Left_" />
+                    <SelectField field="Right_coor" selected="False" rename="Right_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="False" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="False" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_Count" selected="False" input="Right_" />
+                    <SelectField field="Right_Concat_adj_label" selected="False" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="331">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+            <Position x="2562" y="402" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <ByName_ErrorMode>Warning</ByName_ErrorMode>
+              <ByName_OutputMode>All</ByName_OutputMode>
+              <Mode>ByName</Mode>
+              <SetOutputOrder value="False" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+        </Node>
+        <Node ToolID="332">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="2274" y="474" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="coor" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="coor" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Right_coor" selected="True" rename="Right_coor" input="Right_" />
+                    <SelectField field="Right_X" selected="True" rename="Right_X" input="Right_" />
+                    <SelectField field="Right_Y" selected="True" rename="Right_Y" input="Right_" />
+                    <SelectField field="Right_Count" selected="True" rename="Right_Count" input="Right_" />
+                    <SelectField field="Right_Concat_adj_label" selected="True" rename="Right_Concat_adj_label" input="Right_" />
+                    <SelectField field="Right_tile" selected="True" rename="Right_tile" input="Right_" />
+                    <SelectField field="*Unknown" selected="True" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="358">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="1890" y="438" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="coor" order="Ascending" />
+                <Field field="adj_label" order="Ascending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>coor - Ascending
+adj_label - Ascending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="359">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="1890" y="522" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="coor" order="Ascending" />
+                <Field field="adj_label" order="Ascending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>coor - Ascending
+adj_label - Ascending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+        <Node ToolID="295">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="2010" y="270" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\ProgramData\Alteryx\Engine\Engine_44044_004f642250f14350bf39022a2ea118ee_\Engine_44044_eb3964c734414720aef3a0a64956df86~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="325">
+          <GuiSettings Plugin="AlteryxSpatialPluginsGui.Summarize.Summarize">
+            <Position x="1986" y="522" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SummarizeFields>
+                <SummarizeField field="coor" action="GroupBy" rename="coor" />
+                <SummarizeField field="X" action="GroupBy" rename="X" />
+                <SummarizeField field="Y" action="GroupBy" rename="Y" />
+                <SummarizeField field="adj_label" action="Count" rename="Count" />
+                <SummarizeField field="adj_label" action="Concat" rename="Concat_adj_label">
+                  <Concat_Start />
+                  <Separator>,</Separator>
+                  <Concat_End />
+                </SummarizeField>
+              </SummarizeFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxSummarize" />
+        </Node>
+        <Node ToolID="326">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="2082" y="522" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>=</Operator>
+                <Field>Count</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2026-12-16 10:23:08</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>2</Operand>
+                  <StartDate>2026-12-16 10:23:08</StartDate>
+                  <EndDate>2026-12-16 10:23:08</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>[Count] = 2</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="327">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="2178" y="522" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Switch([Concat_adj_label],NULL(),&#xA;'above,below','|',&#xA;'above,left','J',&#xA;'above,right','L',&#xA;'below,left','7',&#xA;'below,right','F',&#xA;'left,right','-')" field="tile" size="1" type="V_String" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>tile = Switch([Concat_adj_label],NULL(),
+'above,below','|',
+'above,left','J',
+'a...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="328">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1794" y="522" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="coor" selected="True" />
+                <SelectField field="X" selected="True" />
+                <SelectField field="Y" selected="True" />
+                <SelectField field="adj_label" selected="True" />
+                <SelectField field="adj_tile" selected="True" />
+                <SelectField field="*Unknown" selected="False" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+      </ChildNodes>
+    </Node>
   </Nodes>
   <Connections>
     <Connection>
       <Origin ToolID="51" Connection="FullData" />
+      <Destination ToolID="274" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="274" Connection="Output" />
+      <Destination ToolID="275" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="275" Connection="Output" />
+      <Destination ToolID="276" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="276" Connection="Output" />
+      <Destination ToolID="279" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="277" Connection="Output" />
       <Destination ToolID="273" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="277" Connection="Output" />
+      <Destination ToolID="281" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="277" Connection="Output" />
+      <Destination ToolID="370" Connection="Input331" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="279" Connection="Output" />
+      <Destination ToolID="280" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="280" Connection="Output" />
+      <Destination ToolID="291" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="280" Connection="Output" />
+      <Destination ToolID="366" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="281" Connection="Output" />
+      <Destination ToolID="283" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="283" Connection="Output" />
+      <Destination ToolID="282" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="291" Connection="Output" />
+      <Destination ToolID="277" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="364" Connection="True" />
+      <Destination ToolID="367" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="366" Connection="Output" />
+      <Destination ToolID="367" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="365" Connection="Output" />
+      <Destination ToolID="369" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="367" Connection="Output" />
+      <Destination ToolID="365" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="369" Connection="Output" />
+      <Destination ToolID="355" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="374" Connection="Output" />
+      <Destination ToolID="375" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="377" Connection="True" />
+      <Destination ToolID="375" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="375" Connection="Output" />
+      <Destination ToolID="376" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="376" Connection="Output" />
+      <Destination ToolID="403" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="377" Connection="True" />
+      <Destination ToolID="409" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="407" Connection="Output" />
+      <Destination ToolID="409" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="378" Connection="Output" />
+      <Destination ToolID="377" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="378" Connection="Output" />
+      <Destination ToolID="388" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="387" Connection="Output" />
+      <Destination ToolID="388" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="379" Connection="Join" />
+      <Destination ToolID="380" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="379" Connection="Join" />
+      <Destination ToolID="382" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="379" Connection="Join" />
+      <Destination ToolID="383" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="379" Connection="Join" />
+      <Destination ToolID="406" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="379" Connection="Join" />
+      <Destination ToolID="407" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="379" Connection="Join" />
+      <Destination ToolID="412" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="381" Connection="Output" />
+      <Destination ToolID="397" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="382" Connection="Output" />
+      <Destination ToolID="381" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="383" Connection="True" />
+      <Destination ToolID="391" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="383" Connection="True" />
+      <Destination ToolID="401" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="385" Connection="Output" />
+      <Destination ToolID="386" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="386" Connection="True" />
+      <Destination ToolID="387" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="387" Connection="Output" />
+      <Destination ToolID="394" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="400" Connection="Output" />
+      <Destination ToolID="394" Connection="Right" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="388" Connection="Join" />
+      <Destination ToolID="389" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="388" Connection="Left" />
+      <Destination ToolID="389" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="389" Connection="Output" />
+      <Destination ToolID="392" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="394" Connection="Right" />
+      <Destination ToolID="392" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="390" Connection="Output" />
+      <Destination ToolID="395" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="391" Connection="True" />
+      <Destination ToolID="390" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="392" Connection="Join" />
+      <Destination ToolID="393" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="392" Connection="Left" />
+      <Destination ToolID="393" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="395" Connection="Output" />
+      <Destination ToolID="385" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="396" Connection="Output" />
+      <Destination ToolID="398" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="398" Connection="Output" />
+      <Destination ToolID="399" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="399" Connection="True" />
+      <Destination ToolID="400" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="401" Connection="Output" />
+      <Destination ToolID="396" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="403" Connection="True" />
+      <Destination ToolID="379" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="403" Connection="True" />
+      <Destination ToolID="379" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="409" Connection="Join" />
+      <Destination ToolID="411" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="410" Connection="Output" />
+      <Destination ToolID="411" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="411" Connection="Output" />
+      <Destination ToolID="408" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="411" Connection="Output" />
+      <Destination ToolID="413" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="412" Connection="Output" />
+      <Destination ToolID="410" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="413" Connection="Output" />
+      <Destination ToolID="414" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="361" Connection="Output" />
+      <Destination ToolID="362" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="362" Connection="Output" />
+      <Destination ToolID="363" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="370" Connection="Output" />
+      <Destination ToolID="364" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="370" Connection="Output" />
+      <Destination ToolID="289" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="370" Connection="Output" />
+      <Destination ToolID="361" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="370" Connection="Output" />
+      <Destination ToolID="378" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="371" Connection="Output" />
+      <Destination ToolID="372" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="372" Connection="Output" />
+      <Destination ToolID="373" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="284" Connection="Output" />
+      <Destination ToolID="285" Connection="Source" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="288" Connection="True" />
+      <Destination ToolID="285" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="285" Connection="Output" />
+      <Destination ToolID="286" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="286" Connection="Output" />
+      <Destination ToolID="290" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="297" Connection="True" />
+      <Destination ToolID="290" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="289" Connection="Output" />
+      <Destination ToolID="288" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="289" Connection="Output" />
+      <Destination ToolID="297" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="289" Connection="Output" />
+      <Destination ToolID="302" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="301" Connection="Output" />
+      <Destination ToolID="302" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="290" Connection="Join" />
+      <Destination ToolID="292" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="290" Connection="Join" />
+      <Destination ToolID="294" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="290" Connection="Join" />
+      <Destination ToolID="296" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="293" Connection="Output" />
+      <Destination ToolID="295" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="294" Connection="Output" />
+      <Destination ToolID="293" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="296" Connection="True" />
+      <Destination ToolID="324" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="296" Connection="True" />
+      <Destination ToolID="328" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="299" Connection="Output" />
+      <Destination ToolID="300" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="300" Connection="True" />
+      <Destination ToolID="301" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="301" Connection="Output" />
+      <Destination ToolID="332" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="327" Connection="Output" />
+      <Destination ToolID="332" Connection="Right" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="302" Connection="Join" />
+      <Destination ToolID="303" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="302" Connection="Left" />
+      <Destination ToolID="303" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="303" Connection="Output" />
+      <Destination ToolID="330" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="332" Connection="Right" />
+      <Destination ToolID="330" Connection="Right" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="323" Connection="Output" />
+      <Destination ToolID="358" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="324" Connection="True" />
+      <Destination ToolID="323" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="330" Connection="Join" />
+      <Destination ToolID="331" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="330" Connection="Left" />
+      <Destination ToolID="331" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="358" Connection="Output" />
+      <Destination ToolID="299" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="359" Connection="Output" />
+      <Destination ToolID="325" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="325" Connection="Output" />
+      <Destination ToolID="326" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="326" Connection="True" />
+      <Destination ToolID="327" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="328" Connection="Output" />
+      <Destination ToolID="359" Connection="Input" />
     </Connection>
   </Connections>
   <Properties>
